@@ -143,6 +143,11 @@ export const enCaseStudies: Record<string, CaseStudy> = {
       text: 'Pinterest advertising works for more than online stores. For a B2B brand that sells through salons or distributors, it builds demand among end customers — and that demand turns into orders from partners.',
       ctaLabel: 'Discuss Pinterest Ads',
     },
+    serviceLink: {
+      text: 'Want the same Pinterest demand for your brand?',
+      label: 'Pinterest Ads management',
+      href: '/services/pinterest-ads',
+    },
     faqTitle: 'Pinterest advertising FAQ',
     faq: [
       [
@@ -291,6 +296,11 @@ export const enCaseStudies: Record<string, CaseStudy> = {
       title: 'Conclusion',
       text: 'For a decor brand, Pinterest is more than inspiration — it is a full sales channel. The key is patience in the first 2–3 months and retargeting people who save pins, because that is when delayed demand kicks in.',
       ctaLabel: 'Get a store audit',
+    },
+    serviceLink: {
+      text: 'Selling a visual product? Pinterest can become a separate source of orders.',
+      label: 'Pinterest Ads management',
+      href: '/services/pinterest-ads',
     },
     faqTitle: 'Pinterest Ads for online stores: FAQ',
     faq: [

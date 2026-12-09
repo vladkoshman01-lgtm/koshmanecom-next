@@ -39,6 +39,8 @@ export const SERVICE_PAGE_BY_ITEM: Record<string, string> = {
   'shopify-dev|Shopify': 'shopify',
   'ads|Google Ads': 'google-ads',
   'marketplaces|Etsy магазин': 'etsy',
+  'ads|Pinterest Ads': 'pinterest-ads',
+  'pinterest|Pinterest Ads': 'pinterest-ads',
 };
 
 /** Мови, якими сторінка послуги існує (українська — завжди). Для hreflang. */

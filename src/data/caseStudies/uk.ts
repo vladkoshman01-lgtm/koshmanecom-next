@@ -165,6 +165,11 @@ export const ukCaseStudies: Record<string, CaseStudy> = {
       text: 'Реклама в Pinterest працює не лише для інтернет-магазинів. Для B2B-бренду, який продає через салони чи дистриб’юторів, вона створює попит у кінцевих покупців. Цей попит перетворюється на замовлення від партнерів.',
       ctaLabel: 'Обговорити Pinterest Ads',
     },
+    serviceLink: {
+      text: 'Хочете такий самий попит з Pinterest для свого бренду?',
+      label: 'Реклама в Pinterest для брендів',
+      href: '/services/pinterest-ads',
+    },
     faqTitle: 'Часті запитання про рекламу в Pinterest',
     faq: [
       [
@@ -369,6 +374,11 @@ export const ukCaseStudies: Record<string, CaseStudy> = {
       title: 'Висновок',
       text: 'Для бренду декору Pinterest — це не лише натхнення, а повноцінний канал продажів. Ключ до результату — терпіння в перші 2–3 місяці і ретаргетинг на збереження, бо саме тоді починає працювати відкладений попит.',
       ctaLabel: 'Отримати аудит магазину',
+    },
+    serviceLink: {
+      text: 'Продаєте візуальний продукт у ЄС чи США? Pinterest може стати окремим джерелом замовлень.',
+      label: 'Реклама в Pinterest для брендів',
+      href: '/services/pinterest-ads',
     },
     faqTitle: 'Часті запитання про Pinterest Ads для інтернет-магазину',
     faq: [

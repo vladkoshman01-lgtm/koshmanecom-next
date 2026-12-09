@@ -1,4 +1,5 @@
 import type { ServicePage } from './types';
+import pinterestAds from './pinterestAds.uk';
 
 /**
  * Українські тексти сторінок окремих послуг — еталон для EN і SK.
@@ -1239,7 +1240,7 @@ const etsy: ServicePage = {
       'Pinterest',
       'Pinterest для Etsy',
       'Зовнішній трафік на Etsy-магазин через піни, дошки та рекламу.',
-      '/services#pinterest',
+      '/services/pinterest-ads',
     ],
     [
       'Інструменти',
@@ -1468,6 +1469,7 @@ export const ukServicePages: Record<string, ServicePage> = {
   [shopify.slug]: shopify,
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
+  [pinterestAds.slug]: pinterestAds,
 };
 
 export default ukServicePages;

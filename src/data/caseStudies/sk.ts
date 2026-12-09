@@ -142,6 +142,11 @@ export const skCaseStudies: Record<string, CaseStudy> = {
       text: 'Reklama na Pintereste nefunguje len pre e-shopy. Pre B2B značku, ktorá predáva cez salóny alebo distribútorov, vytvára dopyt u koncových zákazníkov. Tento dopyt sa mení na objednávky od partnerov.',
       ctaLabel: 'Prebrať Pinterest Ads',
     },
+    serviceLink: {
+      text: 'Chcete taký dopyt z Pinterestu aj pre svoju značku?',
+      label: 'Pinterest Ads pre e-shopy a značky',
+      href: '/services/pinterest-ads',
+    },
     faqTitle: 'Časté otázky o reklame na Pintereste',
     faq: [
       [
@@ -289,6 +294,11 @@ export const skCaseStudies: Record<string, CaseStudy> = {
       title: 'Záver',
       text: 'Pre značku dekorácií nie je Pinterest len inšpirácia, ale plnohodnotný predajný kanál. Kľúčom k výsledku je trpezlivosť v prvých 2 – 3 mesiacoch a retargeting na uloženia, pretože práve vtedy začne fungovať odložený dopyt.',
       ctaLabel: 'Získať audit e-shopu',
+    },
+    serviceLink: {
+      text: 'Predávate vizuálny produkt? Pinterest môže byť samostatným zdrojom objednávok.',
+      label: 'Pinterest Ads pre e-shopy a značky',
+      href: '/services/pinterest-ads',
     },
     faqTitle: 'Časté otázky o Pinterest Ads pre e-shopy',
     faq: [

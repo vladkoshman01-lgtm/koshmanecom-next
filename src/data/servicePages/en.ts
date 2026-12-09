@@ -1,4 +1,5 @@
 import type { ServicePage } from './types';
+import pinterestAds from './pinterestAds.en';
 
 /**
  * English copy for single-service pages.
@@ -976,7 +977,7 @@ const etsy: ServicePage = {
     ['Strategy and growth plan', 'Etsy shop audit', 'Shop and competitor analysis with a plan for further growth.', '/services#strategy'],
     ['Case study', 'Etsy jewelry shop SEO', 'An example of our work with an existing Etsy shop, its listings, SEO and structure.', '/cases/etsy-jewelry-shop-seo'],
     ['Advertising', 'Marketplace advertising', 'Etsy Ads and other marketplace advertising — once your listings are ready.', '/services#ads'],
-    ['Pinterest', 'Pinterest for Etsy', 'External traffic to your Etsy shop through pins, boards and ads.', '/services#pinterest'],
+    ['Pinterest', 'Pinterest for Etsy', 'External traffic to your Etsy shop through pins, boards and ads.', '/services/pinterest-ads'],
     ['Tools', 'Etsy profit calculator', 'What you keep from each sale after Etsy fees, shipping and costs.', '/kalkulyator-prybutku-etsy'],
   ],
   extraSections: [
@@ -1147,6 +1148,7 @@ export const enServicePages: Record<string, ServicePage> = {
   [shopify.slug]: shopify,
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
+  [pinterestAds.slug]: pinterestAds,
 };
 
 export default enServicePages;
