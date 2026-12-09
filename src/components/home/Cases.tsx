@@ -58,7 +58,7 @@ export default function Cases() {
     el.style.scrollSnapType = 'none';
 
     const tick = (now: number) => {
-      const p = Math.min(1, (now - start) / duration);
+      const p = Math.min(1, Math.max(0, (now - start) / duration));
       const eased = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
       el.scrollLeft = from + (target - from) * eased;
 

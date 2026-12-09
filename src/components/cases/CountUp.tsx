@@ -68,7 +68,10 @@ export default function CountUp({
     const start = performance.now();
     let raf = 0;
     const tick = (now: number) => {
-      const p = Math.min(1, (now - start) / duration);
+      // Мітка часу кадру може бути трохи раніше за start (а в ботах, що рендерять JS,
+      // ще й «стрибати»), тоді прогрес від'ємний і з'являються числа на кшталт «-69 490».
+      // Тому обмежуємо прогрес діапазоном 0…1.
+      const p = Math.min(1, Math.max(0, (now - start) / duration));
       const eased = 1 - Math.pow(1 - p, 3);
       // Останній кадр — рівно вихідний рядок, щоб не розійтися з текстом у HTML
       setShown(p < 1 ? `${prefix}${format(target * eased, decimals, locale)}${suffix}` : value);
