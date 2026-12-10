@@ -469,7 +469,7 @@ export const skCaseStudies: Record<string, CaseStudy> = {
     keywords:
       'B2B e-shop, B2B eshop Shopify, B2B portál pre e-shop, Shopify Slovensko, veľkoobchod na Shopify, Shopify B2B bez Plus, tvorba e-shopu na Shopify',
     breadcrumb: 'B2B e-shop na Shopify pre materiály na nechty',
-    h1: 'Prípadová štúdia: ako sme spustili B2B portál pre nechtové dizajnérky na Shopify bez tarifu Plus',
+    h1: 'Prípadová štúdia Shopify B2B: +58 % tržieb po spustení veľkoobchodu pre profesionálky',
     lead: 'Nový web, B2B portál so zľavami až 25 % a +58 % tržieb mesačne pre slovenský e-shop s materiálmi na nechty.',
     tags: ['Shopify', 'B2B', 'Beauty', 'Slovensko'],
     summary:
@@ -492,7 +492,7 @@ export const skCaseStudies: Record<string, CaseStudy> = {
       ['20 000 $+', 'ročne ušetrených na tarife'],
     ],
     task: {
-      title: 'Úloha: predávať profesionálkam a nepreplácať Shopify',
+      title: 'Čo klientka potrebovala',
       paragraphs: [
         'Medzi zákazníkmi e-shopu je veľa profesionálok: nechtových dizajnérok a salónov, ktoré nakupujú gél laky, bázy a nástroje pravidelne a vo väčšom. Potrebujú vlastné ceny, rýchlu objednávku a pocit, že e-shop je robený pre ne.',
         'Plnohodnotné B2B v Shopify vtedy ponúkal len tarif Shopify Plus, od 2 300 $ mesačne. Klientka chcela riešenie, ktoré dá profesionálkam všetko potrebné bez takého poplatku. A popri tom obnoviť vzhľad webu a upratať katalóg.',
@@ -506,10 +506,10 @@ export const skCaseStudies: Record<string, CaseStudy> = {
         title: 'Ako prebiehal projekt',
         badge: 'mesačná správa e-shopu',
         items: [
-          ['Katalóg a dizajn', 'Prerobili sme kategórie aj vizuál: tovar sa nájde na pár klikov a e-shop pôsobí ako profesionálna značka.', 'brush'],
-          ['B2B portál', 'Profesionálka sa zaregistruje, manažér overí jej status a ďalej nakupuje za svoje ceny v tom istom e-shope.', 'key'],
-          ['Landing page pre profesionálky', 'Samostatná stránka s podmienkami, úrovňami zliav a registráciou. Konečne je kam posielať profesionálky z akéhokoľvek kanála.', 'edit'],
-          ['Spustenie a správa', 'Prepojili sme potrebné služby, v júli spustili a e-shop ďalej mesačne spravujeme.', 'handoff'],
+          ['B2B systém', 'Portál pre profesionálky na SparkLayer: registrácia, overenie statusu cez tag b2b_verified a samostatná šablóna produktu s veľkoobchodnými cenami.', 'key'],
+          ['B2B landing page a bloky', 'Stránka pre profesionálky s registračným formulárom a v maloobchodnom e-shope bloky, ktoré ich vedú k veľkoobchodným podmienkam.', 'edit'],
+          ['UX a katalóg', 'Filtre katalógu, nová stránka produktu, obnovená úvodná stránka aj mobilná verzia: nakupuje sa ľahko z akéhokoľvek zariadenia.', 'brush'],
+          ['Technická optimalizácia', 'Opravili sme chyby, ktoré sa na webe nahromadili: e-shop je rýchlejší a stabilnejší. Ďalej ho mesačne spravujeme.', 'settings'],
         ],
       },
       cards: [

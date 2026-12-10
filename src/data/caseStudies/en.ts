@@ -471,7 +471,7 @@ export const enCaseStudies: Record<string, CaseStudy> = {
     keywords:
       'Shopify B2B, Shopify wholesale, Shopify B2B without Plus, Shopify tiered pricing, Shopify wholesale portal, Shopify Plus alternative, Shopify case study',
     breadcrumb: 'Shopify B2B for a nail supplies store',
-    h1: 'Shopify B2B case study: how we opened wholesale for nail techs without Shopify Plus',
+    h1: 'Shopify B2B case study: +58% sales after launching wholesale for nail techs',
     lead: 'A new site, a trade portal with discounts of up to 25% and +58% monthly sales for a nail supplies store in Slovakia.',
     tags: ['Shopify', 'B2B', 'Beauty', 'Slovakia'],
     summary:
@@ -494,7 +494,7 @@ export const enCaseStudies: Record<string, CaseStudy> = {
       ['$20,000+', 'a year saved on the plan'],
     ],
     task: {
-      title: 'The goal: sell to professionals without overpaying Shopify',
+      title: 'What the client needed',
       paragraphs: [
         'Many of the store’s customers are professionals: nail technicians and salons who buy gel polishes, bases and tools regularly and in bulk. They need their own prices, fast ordering and a store that feels made for them.',
         'At the time, full B2B on Shopify meant Shopify Plus, starting at $2,300 a month. The client asked for a setup that gives professionals everything they need without that fee, plus a fresh look for the site and a tidy catalogue.',
@@ -508,10 +508,10 @@ export const enCaseStudies: Record<string, CaseStudy> = {
         title: 'How the project ran',
         badge: 'monthly support',
         items: [
-          ['Catalogue and design', 'We rebuilt the categories and the look of the site: products are a few clicks away and the store looks like a professional brand.', 'brush'],
-          ['Trade portal', 'A nail tech signs up, a manager confirms their status, and from then on they buy at their own prices in the same store.', 'key'],
-          ['Trade landing page', 'A dedicated page with the terms, discount tiers and a sign-up form. Every channel now has somewhere to send professionals.', 'edit'],
-          ['Launch and support', 'We connected the services the store needed, launched in July and stayed on for monthly support.', 'handoff'],
+          ['B2B system', 'A trade portal on SparkLayer: sign-up, status approval via the b2b_verified customer tag and a dedicated product template with trade prices.', 'key'],
+          ['B2B landing page and blocks', 'A page for nail techs with a sign-up form, plus blocks in the retail store that lead professionals to the trade terms.', 'edit'],
+          ['UX and catalogue', 'Catalogue filters, a new product page, a refreshed homepage and mobile version: buying is easier on any device.', 'brush'],
+          ['Technical optimisation', 'We fixed the bugs that had built up on the site, so the store is faster and more stable. We now look after it with monthly support.', 'settings'],
         ],
       },
       cards: [
