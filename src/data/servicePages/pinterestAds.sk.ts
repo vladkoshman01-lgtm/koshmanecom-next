@@ -29,6 +29,7 @@ const pinterestAds: ServicePage = {
   stepsCta: 'Prebrať Pinterest Ads',
   leadPosition: 'after-price',
   expertPosition: 'after-faq',
+  leadTheme: 'dark',
   heroCta: { primary: 'Prebrať projekt', secondary: 'Konzultácia zadarmo' },
   facts: [
     ['Formát', 'Nastavenie a správa'],

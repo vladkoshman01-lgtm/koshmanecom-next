@@ -61,7 +61,7 @@ export default function ServiceCalculator({
   ];
 
   return (
-    <section id="calculator" className="scroll-mt-16 bg-[#F4F4F4] md:scroll-mt-[5.125rem]">
+    <section id="calculator" className="scroll-mt-16 bg-white md:scroll-mt-[5.125rem]">
       <div
         className="shell py-14 md:py-24"
         data-calc=""
@@ -74,7 +74,7 @@ export default function ServiceCalculator({
 
         <div className="mt-10 grid gap-6 md:mt-12 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10">
           {/* Поля */}
-          <div className="flex flex-col gap-6 bg-white p-6 md:p-9">
+          <div className="flex flex-col gap-6 bg-[#F4F4F4] p-6 md:p-9">
             {fields.map((f) => (
               <label key={f.key} className="block">
                 <span className="text-[0.9375rem] font-semibold text-[#222222]">{f.label}</span>

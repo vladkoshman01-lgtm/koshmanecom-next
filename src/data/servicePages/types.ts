@@ -106,6 +106,8 @@ export type ServicePage = {
   stepsCta?: string;
   /** Де стоїть лід-форма: після вартості чи в кінці сторінки (за замовчуванням). */
   leadPosition?: 'after-price' | 'after-faq' | 'end';
+  /** Тема лід-форми сторінки: світла (за замовчуванням) чи темна — щоб не зливалася з сусідніми блоками. */
+  leadTheme?: 'dark' | 'light';
   /** Де стоїть блок експерта: перед FAQ (за замовчуванням) чи після нього. */
   expertPosition?: 'before-faq' | 'after-faq';
   heroCta?: { primary: string; secondary: string };
