@@ -5,6 +5,12 @@ import type { ServicePage } from './types';
  * Hlavný dopyt: „pinterest ads“ (SK 50/mes., CZ 90/mes., DataForSEO 12/2026) — slovenské
  * „pinterest reklama“ má len ~10/mes. Preto „Pinterest Ads“ v title, H1 a URL.
  * Bez cien (rozhodnutie Vlada 10. 12. 2026), offers: false. Čísla iba z publikovaných prípadových štúdií.
+ * Джерела фактів про платформу: цілі кампаній https://help.pinterest.com/en/business/article/campaign-objectives ;
+ * країни з доступною рекламою (UA немає, SK/CZ є) https://help.pinterest.com/en/business/availability/ads-availability ;
+ * розміщення https://help.pinterest.com/en/business/article/placement ; ключові слова https://help.pinterest.com/en/business/article/keyword-targeting ;
+ * бізнес-акаунт https://help.pinterest.com/en/business/article/get-a-business-account ;
+ * 661 млн MAU, 80+ млрд пошуків, >50% комерційні https://newsroom.pinterest.com/news/pinterest-microsoft-advertising-integration-2026/ ; 96% без бренду — Pinterest Q2 2026 earnings call.
+ * Наші цифри (17 000 візитів, ROAS 1,6→4,1x, 1 050 замовлень, каруселі/відео, CTR≠продажі) — лише з опублікованих кейсів.
  */
 const pinterestAds: ServicePage = {
   slug: 'pinterest-ads',
@@ -35,7 +41,7 @@ const pinterestAds: ServicePage = {
   tldr: [
     'Pinterest Ads je reklama vo vyhľadávaní a feede Pinterestu, kde ľudia plánujú nákupy: bývanie, móda, svadby, kozmetika, darčeky.',
     'Najviac prináša e-shopom a značkám s vizuálnym produktom, aj B2B značkám, ktoré predávajú cez salóny a obchody.',
-    'Pinterest je silný najmä v Nemecku, Francúzsku a Poľsku. Slovenským e-shopom preto často spúšťame kampane aj pre krajiny, kam už posielajú tovar.',
+    'Reklama na Pintereste je dostupná pre slovenské aj české firmy. Slovensko je však malý trh, preto kampane často spúšťame aj pre krajiny, kam už posielate tovar.',
     'Naše výsledky: 17 000 návštev webu mesačne pre výrobcu svadobných šiat vo Francúzsku a ROAS 4,1x pre e-shop s dekoráciami v Nemecku a Poľsku.',
   ],
   forTitle: 'Pre koho je Pinterest Ads vhodný?',
@@ -74,8 +80,8 @@ const pinterestAds: ServicePage = {
   compare: [
     ['Prečo tam človek je', 'Oddychuje a komunikuje, reklama ho ruší', 'Hľadá nápady na nákup: viac ako 80 mld. vyhľadávaní mesačne, viac ako polovica komerčných'],
     ['Výber značky', 'Kupuje najmä od tých, ktorých už pozná a sleduje', '96 % vyhľadávaní je bez názvu značky: človek sa ešte nerozhodol, od koho kúpi, a môže si vybrať vás'],
-    ['Ako nájdete zákazníka', 'Hádate podľa záujmov a správania, koho by to mohlo zaujímať', 'Kľúčové slová ako v Google: reklamu vidí ten, kto práve teraz hľadá váš produkt'],
-    ['Ako dlho reklama pracuje', 'Kým platíte. Kreatívy rýchlo „vyhoria“ a treba ich stále meniť', 'Piny sa ukladajú na nástenky a nachádzajú vo vyhľadávaní, takže privádzajú ľudí aj po kampani'],
+    ['Ako nájdete zákazníka', 'Bez kľúčových slov: len záujmy, správanie a vlastné publiká', 'Kľúčové slová ako v Google: reklamu vidí ten, kto práve teraz hľadá váš produkt'],
+    ['Návrat k reklame', 'Príspevok zmizne z feedu a ťažko ho nájsť znova', 'Pin si človek uloží na nástenku a vráti sa k nemu, keď je pripravený kúpiť'],
     ['Ako sa nakupuje', 'Impulzívne: videl, klikol, zabudol', 'Plánuje sa dopredu: svadba, rekonštrukcia, sviatky. Dostanete sa do plánu nákupu'],
     ['Konkurencia', 'Reklamuje sa tu takmer celá vaša konkurencia a o pozornosť treba bojovať', 'Vo vašom segmente tu konkurencia často ešte nie je, takže je ľahšie vyniknúť'],
     ['Publikum', 'Veľké, no feed je preplnený reklamou', '661 mil. ľudí mesačne a každý rok ich pribudne o 10 %'],
@@ -104,7 +110,11 @@ const pinterestAds: ServicePage = {
     ],
     [
       'Používajú Slováci Pinterest?',
-      'Áno, ale menej ako Nemci alebo Francúzi. Slovenským e-shopom preto často odporúčame spustiť Pinterest aj pre Česko a ďalšie krajiny EÚ, kam už posielate tovar.',
+      'Áno, a reklama na Pintereste je pre slovenské firmy oficiálne dostupná. Slovensko je však malý trh, preto často odporúčame spustiť kampane aj pre Česko a ďalšie krajiny EÚ, kam už posielate tovar.',
+    ],
+    [
+      'Potrebujem Pinterest Business účet?',
+      'Áno. Reklamu na Pintereste môžu spúšťať len firemné (Business) účty. Účet je zadarmo a pomôžeme vám ho nastaviť spolu s reklamným účtom a meraním.',
     ],
     [
       'Za aký čas uvidím výsledky?',
@@ -190,7 +200,7 @@ const pinterestAds: ServicePage = {
       marker: 'numbered',
       tone: 'dark',
       placement: 'after-included',
-      title: 'Čo sme sa naučili za roky práce s Pinterestom',
+      title: 'Čo sme sa naučili v našich kampaniach na Pintereste',
       intro: 'Tri závery z našich kampaní, ktoré dnes používame v každom projekte.',
       variant: 'list',
       items: [

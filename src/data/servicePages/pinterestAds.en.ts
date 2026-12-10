@@ -5,6 +5,12 @@ import type { ServicePage } from './types';
  * Main queries (DataForSEO, US, 12/2026): "pinterest ads" 5,400/mo, "pinterest ads cost" 140,
  * "how much do pinterest ads cost" 90, "pinterest ads agency" 70. Cost questions get their own block.
  * No prices (Vlad's decision, 10 Dec 2026), offers: false. Numbers only from published case studies.
+ * Джерела фактів про платформу: цілі кампаній https://help.pinterest.com/en/business/article/campaign-objectives ;
+ * країни з доступною рекламою (UA немає, SK/CZ є) https://help.pinterest.com/en/business/availability/ads-availability ;
+ * розміщення https://help.pinterest.com/en/business/article/placement ; ключові слова https://help.pinterest.com/en/business/article/keyword-targeting ;
+ * бізнес-акаунт https://help.pinterest.com/en/business/article/get-a-business-account ;
+ * 661 млн MAU, 80+ млрд пошуків, >50% комерційні https://newsroom.pinterest.com/news/pinterest-microsoft-advertising-integration-2026/ ; 96% без бренду — Pinterest Q2 2026 earnings call.
+ * Наші цифри (17 000 візитів, ROAS 1,6→4,1x, 1 050 замовлень, каруселі/відео, CTR≠продажі) — лише з опублікованих кейсів.
  */
 const pinterestAds: ServicePage = {
   slug: 'pinterest-ads',
@@ -13,8 +19,8 @@ const pinterestAds: ServicePage = {
   short: 'Pinterest Ads',
   metaTitle: 'Pinterest Ads Agency for E-commerce Brands | Koshman Ecom',
   metaDescription:
-    'Pinterest Ads setup and management for e-commerce and B2B brands in Europe and the US: creatives, catalog, tracking and optimization for sales. Case studies: 17,000 monthly visits, 4.1x ROAS.',
-  h1: 'Pinterest Ads management for e-commerce brands',
+    'Pinterest advertising for e-commerce and B2B brands in Europe and the US: setup, shopping ads, tracking and optimization for sales. Case study: 4.1x ROAS.',
+  h1: 'Pinterest Ads agency for e-commerce brands',
   lead: 'We set up and run Pinterest Ads so your products reach people who are already planning a purchase: a wedding dress, a new living room, a Christmas gift.',
   leadExtra:
     'We work with e-commerce and B2B brands with a visual product across Europe and the US. We build campaigns around orders and leads, not cheap clicks, and connect Pinterest with your store, tracking and the rest of your advertising.',
@@ -74,8 +80,8 @@ const pinterestAds: ServicePage = {
   compare: [
     ['Why people are there', 'To relax and chat with friends; ads get in the way', 'To find things to buy: 80+ billion searches a month, more than half of them commercial'],
     ['Brand choice', 'People mostly buy from brands they already know and follow', '96% of searches have no brand name: people haven’t chosen who to buy from yet, so they can choose you'],
-    ['How you find customers', 'You guess by interests and behavior who might care', 'Keywords, like Google: your ad reaches people searching for your product right now'],
-    ['How long ads keep working', 'Only while you pay. Creatives burn out fast and need constant replacing', 'Pins get saved to boards and found in search, so they keep bringing people after the campaign'],
+    ['How you find customers', 'No keywords: only interests, behavior and your own audiences', 'Keywords, like Google: your ad reaches people searching for your product right now'],
+    ['Coming back to the ad', 'The post disappears from the feed and is hard to find again', 'People save the pin to a board and come back when they’re ready to buy'],
     ['How people buy', 'On impulse: see, click, forget', 'They plan ahead: weddings, renovations, holidays. You get into the shopping plan'],
     ['Competition', 'Almost all your competitors advertise here, so you fight for attention', 'Your competitors often aren’t here yet, so it’s easier to stand out'],
     ['Audience', 'Huge, but the feed is crowded with ads', '661 million people a month, growing about 10% a year'],
@@ -103,8 +109,12 @@ const pinterestAds: ServicePage = {
       'The cost has two parts: the ad budget you pay directly to Pinterest, and the fee for our work. Cost per click depends on the country, niche and quality of creatives. Before launch we prepare a forecast and recommend a budget for your product.',
     ],
     [
-      'Do Pinterest Ads work for e-commerce?',
+      'Are Pinterest Ads worth it for e-commerce?',
       'Yes, especially for visual products and planned purchases. In one of our projects a home decor store reached 4.1x ROAS and 1,050 orders from Pinterest Ads.',
+    ],
+    [
+      'Do I need a Pinterest business account?',
+      'Yes. Only business accounts can run ads on Pinterest. The account is free, and we’ll help you set it up together with your ad account and tracking.',
     ],
     [
       'How soon will I see results?',
@@ -180,7 +190,7 @@ const pinterestAds: ServicePage = {
       items: [
         ['Awareness and video', 'Introduce your brand to people who haven’t heard of you. Works well before a season and in new markets.'],
         ['Website traffic', 'Bring interested people to your site, a “Where to buy” page or your Etsy shop.'],
-        ['Catalog sales', 'Products from your feed with a photo and price. Pinterest shows people what they’re most likely to love and leads them to buy.'],
+        ['Shopping ads from your catalog', 'Products from your feed with a photo and price. Pinterest shows people what they’re most likely to love and leads them to buy.'],
         ['Leads', 'For B2B and services: people leave their contact or look for a store, and that’s what we measure.'],
       ],
       cta: 'Get a forecast for my brand',
@@ -190,7 +200,7 @@ const pinterestAds: ServicePage = {
       marker: 'numbered',
       tone: 'dark',
       placement: 'after-included',
-      title: 'What years of Pinterest campaigns taught us',
+      title: 'What our Pinterest campaigns taught us',
       intro: 'Three lessons from our campaigns that we now apply in every project.',
       variant: 'list',
       items: [
