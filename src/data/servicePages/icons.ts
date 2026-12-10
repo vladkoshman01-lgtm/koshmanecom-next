@@ -214,8 +214,6 @@ const pinterestAds: ServicePageGraphics = {
   // Кейс сукні, кейс декору, Shopify/Etsy, Google Ads/Shopify, image resizer
   related: [PATHS.trend, PATHS.cart, PATHS.store, PATHS.mega, PATHS.image],
   sections: {
-    // Бюджет Pinterest, оплата за ведення, бізнес-результат
-    'what-is-pinterest-ads': [PATHS.card, PATHS.user, PATHS.target],
     // Нова аудиторія, ремаркетинг, схожі аудиторії
     'campaign-types': [PATHS.search, PATHS.repeat, PATHS.layers],
   },
