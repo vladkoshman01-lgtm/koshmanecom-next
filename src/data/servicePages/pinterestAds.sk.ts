@@ -72,11 +72,13 @@ const pinterestAds: ServicePage = {
   compareTitle: 'Čím sa Pinterest Ads líši od Meta Ads',
   compareColumns: ['Meta Ads (Instagram, Facebook)', 'Pinterest Ads'],
   compare: [
-    ['Čo človek robí', 'Scrolluje príspevky známych a influencerov, nemyslí na nákup', 'Sám hľadá nápady na nákup a ukladá si, čo sa mu páči'],
-    ['Ako pôsobí reklama', 'Ako reklama, ktorá preruší feed', 'Ako ďalší užitočný tip medzi pinmi'],
-    ['Životnosť obsahu', 'Pár dní, potom treba nové kreatívy', 'Mesiace: piny sa ukladajú a nachádzajú vo vyhľadávaní'],
-    ['Cielenie', 'Len záujmy a správanie', 'Záujmy plus kľúčové slová, ako vo vyhľadávaní'],
-    ['Konkurencia', 'Reklamuje sa tu takmer celá vaša konkurencia', 'Vaša konkurencia tu často ešte nie je'],
+    ['Prečo tam človek je', 'Oddychuje a komunikuje, reklama ho ruší', 'Hľadá nápady na nákup: viac ako 80 mld. vyhľadávaní mesačne, viac ako polovica komerčných'],
+    ['Výber značky', 'Kupuje najmä od tých, ktorých už pozná a sleduje', '96 % vyhľadávaní je bez názvu značky: človek sa ešte nerozhodol, od koho kúpi, a môže si vybrať vás'],
+    ['Ako nájdete zákazníka', 'Hádate podľa záujmov a správania, koho by to mohlo zaujímať', 'Kľúčové slová ako v Google: reklamu vidí ten, kto práve teraz hľadá váš produkt'],
+    ['Ako dlho reklama pracuje', 'Kým platíte. Kreatívy rýchlo „vyhoria“ a treba ich stále meniť', 'Piny sa ukladajú na nástenky a nachádzajú vo vyhľadávaní, takže privádzajú ľudí aj po kampani'],
+    ['Ako sa nakupuje', 'Impulzívne: videl, klikol, zabudol', 'Plánuje sa dopredu: svadba, rekonštrukcia, sviatky. Dostanete sa do plánu nákupu'],
+    ['Konkurencia', 'Reklamuje sa tu takmer celá vaša konkurencia a o pozornosť treba bojovať', 'Vo vašom segmente tu konkurencia často ešte nie je, takže je ľahšie vyniknúť'],
+    ['Publikum', 'Veľké, no feed je preplnený reklamou', '661 mil. ľudí mesačne a každý rok ich pribudne o 10 %'],
   ],
   priceTitle: 'Koľko stojí Pinterest Ads?',
   priceText:

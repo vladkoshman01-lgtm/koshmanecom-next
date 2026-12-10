@@ -72,11 +72,13 @@ const pinterestAds: ServicePage = {
   compareTitle: 'How Pinterest Ads differ from Meta Ads',
   compareColumns: ['Meta Ads (Instagram, Facebook)', 'Pinterest Ads'],
   compare: [
-    ['What people are doing', 'Scrolling posts from friends and creators, not thinking about buying', 'Actively searching for purchase ideas and saving what they like'],
-    ['How ads feel', 'Like an ad that interrupts the feed', 'Like one more useful idea among the pins'],
-    ['Content lifespan', 'A few days, then you need new creatives', 'Months: pins get saved and found again in search'],
-    ['Targeting', 'Interests and behavior only', 'Interests plus keywords, like search'],
-    ['Competition', 'Almost all your competitors advertise here', 'Your competitors often aren’t here yet'],
+    ['Why people are there', 'To relax and chat with friends; ads get in the way', 'To find things to buy: 80+ billion searches a month, more than half of them commercial'],
+    ['Brand choice', 'People mostly buy from brands they already know and follow', '96% of searches have no brand name: people haven’t chosen who to buy from yet, so they can choose you'],
+    ['How you find customers', 'You guess by interests and behavior who might care', 'Keywords, like Google: your ad reaches people searching for your product right now'],
+    ['How long ads keep working', 'Only while you pay. Creatives burn out fast and need constant replacing', 'Pins get saved to boards and found in search, so they keep bringing people after the campaign'],
+    ['How people buy', 'On impulse: see, click, forget', 'They plan ahead: weddings, renovations, holidays. You get into the shopping plan'],
+    ['Competition', 'Almost all your competitors advertise here, so you fight for attention', 'Your competitors often aren’t here yet, so it’s easier to stand out'],
+    ['Audience', 'Huge, but the feed is crowded with ads', '661 million people a month, growing about 10% a year'],
   ],
   priceTitle: 'How much do Pinterest Ads cost?',
   priceText:
