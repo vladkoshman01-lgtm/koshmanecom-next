@@ -6,7 +6,8 @@ import AnimatedButton from '@/components/ui/AnimatedButton';
 import { useServiceLead } from '@/components/ServiceLeadProvider';
 import { useRouter } from 'next/navigation';
 import { scrollToLead } from '@/lib/leadAnchor';
-import { fill, useT } from '@/i18n/LocaleProvider';
+import { fill, useLocale, useT } from '@/i18n/LocaleProvider';
+import ServiceCalculator from '@/components/services/ServiceCalculator';
 import { platformGradient } from '@/data/services';
 import { SERVICE_PAGE_GRAPHICS, type ServicePage, type ServicePageExtraSection } from '@/data/servicePages';
 
@@ -371,6 +372,7 @@ export default function ServicePageView({
   lead?: React.ReactNode;
 }) {
   const t = useT();
+  const locale = useLocale();
   const { openLead } = useServiceLead();
   const router = useRouter();
   const [open, setOpen] = useState(0);
@@ -844,6 +846,15 @@ export default function ServicePageView({
           </div>
         </div>
       </section>
+
+      {/* Калькулятор-оцінка — одразу після вартості, перед формою */}
+      {page.calculator ? (
+        <ServiceCalculator
+          calc={page.calculator}
+          locale={locale === 'uk' ? 'uk-UA' : locale === 'sk' ? 'sk-SK' : 'en-GB'}
+          onCta={() => openLead(page.short, page.category)}
+        />
+      ) : null}
 
       {leadAfterPrice ? <React.Fragment key="lead">{lead}</React.Fragment> : null}
 

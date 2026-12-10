@@ -87,6 +87,27 @@ const pinterestAds: ServicePage = {
     ['Competition', 'Almost all your competitors advertise here, so you fight for attention', 'Your competitors often aren’t here yet, so it’s easier to stand out'],
     ['Audience', 'Huge, but the feed is crowded with ads', '661 million people a month, growing about 10% a year'],
   ],
+  calculator: {
+    title: 'What Pinterest Ads could bring you: a quick estimate',
+    intro: 'Enter your budget and average order value. The calculator shows a rough monthly range of clicks, orders and revenue, based on public Pinterest cost-per-click data.',
+    budgetLabel: 'Monthly ad budget',
+    aovLabel: 'Average order value',
+    crLabel: 'Site conversion rate',
+    crHint: 'Not sure? Leave 1%. It sits between the Pinterest median (0.8%) and our case study (≈1.3%).',
+    defaults: { budget: 500, aov: 80, cr: 1 },
+    // $0,70–$1,50 з Benchmarketing, переведено в євро й округлено
+    cpcRange: [0.6, 1.3],
+    resultsTitle: 'Rough monthly estimate',
+    results: { clicks: 'Website visits', orders: 'Orders', revenue: 'Revenue', perEuro: 'Revenue per €1 of ads' },
+    note: 'This is an estimate, not a forecast. The first month goes on testing, and results usually grow after that: in our case study, revenue per €1 of ads grew from €1.60 to €4.10 in six months. We calculate an exact forecast for your product and markets.',
+    cta: 'Get an exact forecast for my store',
+    sourcesLabel: 'Where the numbers come from:',
+    sources: [
+      ['cost per click $0.70–$1.50 (lower quartile and median) and median conversion rate 0.8%: Benchmarketing, Pinterest Ads Benchmarks 2026, converted to euros', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
+      ['there is no reliable Europe-only benchmark (AdBacklog), so treat this as a guide', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
+      ['≈1.3% conversion: our home decor case study, 1,050 orders from 78,000 visits', '/cases/pinterest-ads-home-decor'],
+    ],
+  },
   priceTitle: 'How much do Pinterest Ads cost?',
   priceText:
     'There’s no one price for every project. It depends on the number of markets and languages, the volume of creatives, your catalog and the state of tracking on your site. Send us a request and we’ll prepare a forecast, recommendations and a proposal.',

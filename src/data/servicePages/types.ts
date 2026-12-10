@@ -11,6 +11,28 @@
  *
  * Усі поля опціональні: сторінка сама вирішує, чи їй такий блок потрібен.
  */
+/** Простий калькулятор-оцінка на сторінці послуги. Цифри — діапазоном, з джерелами. */
+export type ServicePageCalculator = {
+  title: string;
+  intro: string;
+  budgetLabel: string;
+  aovLabel: string;
+  crLabel: string;
+  crHint?: string;
+  /** Значення за замовчуванням: бюджет €, середній чек €, конверсія сайту %. */
+  defaults: { budget: number; aov: number; cr: number };
+  /** Діапазон ціни кліку в € [нижня, верхня] — з публічних бенчмарків (див. sources). */
+  cpcRange: [number, number];
+  resultsTitle: string;
+  results: { clicks: string; orders: string; revenue: string; perEuro: string };
+  /** Чесна примітка: це оцінка, а не прогноз. */
+  note: string;
+  cta: string;
+  sourcesLabel: string;
+  /** Джерела орієнтирів: [текст, посилання]; без посилання — наш кейс чи пояснення. */
+  sources: [string, string?][];
+};
+
 export type ServicePageExtraSection = {
   /** Якор секції — на неї можна посилатися зсередини сторінки. */
   id?: string;
@@ -110,6 +132,8 @@ export type ServicePage = {
   /** Порівняння: [критерій, самостійно, з агенцією]. */
   compare?: [string, string, string][];
   compareColumns?: [string, string];
+  /** Калькулятор-оцінка після блоку вартості. */
+  calculator?: ServicePageCalculator;
   priceTitle: string;
   priceText: string;
   /** Підпис кнопки в блоці вартості; без поля — загальний зі словника. */

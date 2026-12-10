@@ -87,6 +87,27 @@ const pinterestAds: ServicePage = {
     ['Konkurencia', 'Reklamuje sa tu takmer celá vaša konkurencia a o pozornosť treba bojovať', 'Vo vašom segmente tu konkurencia často ešte nie je, takže je ľahšie vyniknúť'],
     ['Publikum', 'Veľké, no feed je preplnený reklamou', '661 mil. ľudí mesačne a každý rok ich pribudne o 10 %'],
   ],
+  calculator: {
+    title: 'Čo môže priniesť Pinterest Ads: rýchly odhad',
+    intro: 'Zadajte rozpočet a priemernú objednávku. Kalkulačka ukáže orientačný rozsah klikov, objednávok a tržieb za mesiac podľa verejných údajov o cene kliku na Pintereste.',
+    budgetLabel: 'Rozpočet na reklamu mesačne',
+    aovLabel: 'Priemerná objednávka',
+    crLabel: 'Konverzný pomer webu',
+    crHint: 'Ak ho nepoznáte, nechajte 1 %. Je to medzi mediánom Pinterestu (0,8 %) a naším projektom (≈1,3 %).',
+    defaults: { budget: 500, aov: 80, cr: 1 },
+    // $0,70–$1,50 з Benchmarketing, переведено в євро й округлено
+    cpcRange: [0.6, 1.3],
+    resultsTitle: 'Orientačne za mesiac',
+    results: { clicks: 'Návštevy webu', orders: 'Objednávky', revenue: 'Tržby', perEuro: 'Tržby na 1 € reklamy' },
+    note: 'Je to odhad, nie prognóza. Prvý mesiac patrí testom, potom výsledok zvyčajne rastie: v našom projekte stúpli tržby na 1 € reklamy z 1,6 € na 4,1 € za pol roka. Presnú prognózu spočítame pre váš produkt a trhy.',
+    cta: 'Chcem presnú prognózu pre môj e-shop',
+    sourcesLabel: 'Odkiaľ sú čísla:',
+    sources: [
+      ['cena kliku 0,70–1,50 $ (dolný kvartil a medián) a medián konverzie 0,8 %: Benchmarketing, Pinterest Ads Benchmarks 2026, prepočítané na eurá', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
+      ['spoľahlivé údaje len pre Európu neexistujú (AdBacklog), preto ide o orientačné čísla', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
+      ['konverzia ≈1,3 %: náš projekt e-shopu s dekoráciami, 1 050 objednávok zo 78 000 návštev', '/cases/pinterest-ads-home-decor'],
+    ],
+  },
   priceTitle: 'Koľko stojí Pinterest Ads?',
   priceText:
     'Jednotnú cenu pre všetky projekty nemáme. Závisí od počtu trhov a jazykov, objemu kreatív, katalógu a stavu merania na webe. Pošlite nám dopyt — pripravíme prognózu, odporúčania a cenovú ponuku.',
