@@ -94,7 +94,7 @@ const pinterestAds: ServicePage = {
     budgetLabel: 'Monthly ad budget',
     aovLabel: 'Average order value',
     crLabel: 'Site conversion rate',
-    crHint: 'Not sure? Leave 1%. It sits between the Pinterest median (0.8%) and our case study (≈1.3%).',
+    crHint: 'Not sure? Leave 1%.',
     defaults: { budget: 1000, aov: 100, cr: 1 },
     // $0,70–$1,50 і $2,60–$5,10 з Benchmarketing, переведено в євро й округлено
     cpcRange: [0.6, 1.3],
@@ -107,14 +107,12 @@ const pinterestAds: ServicePage = {
     stagesUnit: 'orders a month on the same budget',
     paybackFrom: 'Expected to pay off from: {stage}',
     paybackNo: 'With these numbers, we’d recommend getting your store ready or raising the average order first. Write to us and we’ll suggest where to start.',
-    note: 'This is an estimate, not a promise. Month-by-month growth comes from our home decor case study, where revenue per €1 of ads grew from €1.60 to €4.10 in six months. Your curve may differ, so we calculate an exact forecast for your product and markets.',
+    note: 'This is an estimate, not a promise. The numbers are approximate: real results depend on your product, store, price and market. We’ll calculate an exact forecast for your store.',
     cta: 'Get an exact forecast for my store',
-    sourcesLabel: 'Where the numbers come from:',
-    sources: [
-      ['cost per click $0.70–$1.50, cost per 1,000 impressions $2.60–$5.10 (lower quartile and median), median conversion rate 0.8%: Benchmarketing, Pinterest Ads Benchmarks 2026, converted to euros', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
-      ['there is no reliable Europe-only benchmark (AdBacklog), so treat this as a guide', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
-      ['≈1.3% conversion and month-by-month growth: our home decor case study (1,050 orders, ROAS 1.6x → 4.1x)', '/cases/pinterest-ads-home-decor'],
-    ],
+    // Джерела орієнтирів (на сторінці не показуємо, рішення Влада 10.12.2026):
+    // ['cost per click $0.70–$1.50, cost per 1,000 impressions $2.60–$5.10 (lower quartile and median), median conversion rate 0.8%: Benchmarketing, Pinterest Ads Benchmarks 2026, converted to euros', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
+    // ['there is no reliable Europe-only benchmark (AdBacklog), so treat this as a guide', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
+    // ['≈1.3% conversion and month-by-month growth: our home decor case study (1,050 orders, ROAS 1.6x → 4.1x)', '/cases/pinterest-ads-home-decor'],
   },
   priceTitle: 'How much do Pinterest Ads cost?',
   priceText:

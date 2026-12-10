@@ -94,7 +94,7 @@ const pinterestAds: ServicePage = {
     budgetLabel: 'Rozpočet na reklamu mesačne',
     aovLabel: 'Priemerná objednávka',
     crLabel: 'Konverzný pomer webu',
-    crHint: 'Ak ho nepoznáte, nechajte 1 %. Je to medzi mediánom Pinterestu (0,8 %) a naším projektom (≈1,3 %).',
+    crHint: 'Ak ho nepoznáte, nechajte 1 %.',
     defaults: { budget: 1000, aov: 100, cr: 1 },
     // $0,70–$1,50 і $2,60–$5,10 з Benchmarketing, переведено в євро й округлено
     cpcRange: [0.6, 1.3],
@@ -107,14 +107,12 @@ const pinterestAds: ServicePage = {
     stagesUnit: 'objednávok mesačne pri rovnakom rozpočte',
     paybackFrom: 'Orientačná návratnosť: {stage}',
     paybackNo: 'Pri takýchto číslach odporúčame najprv pripraviť web alebo zvýšiť priemernú objednávku. Napíšte nám, poradíme, kde začať.',
-    note: 'Je to odhad, nie sľub. Rast po mesiacoch vychádza z nášho projektu e-shopu s dekoráciami, kde tržby na 1 € reklamy stúpli z 1,6 € na 4,1 € za pol roka. Vaša krivka môže byť iná, preto presnú prognózu počítame pre váš produkt a trhy.',
+    note: 'Je to odhad, nie sľub. Čísla sú približné: skutočný výsledok závisí od produktu, webu, ceny a trhu. Presnú prognózu spočítame pre váš e-shop.',
     cta: 'Chcem presnú prognózu pre môj e-shop',
-    sourcesLabel: 'Odkiaľ sú čísla:',
-    sources: [
-      ['cena kliku 0,70–1,50 $, cena 1 000 zobrazení 2,60–5,10 $ (dolný kvartil a medián), medián konverzie 0,8 %: Benchmarketing, Pinterest Ads Benchmarks 2026, prepočítané na eurá', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
-      ['spoľahlivé údaje len pre Európu neexistujú (AdBacklog), preto ide o orientačné čísla', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
-      ['konverzia ≈1,3 % a rast po mesiacoch: náš projekt e-shopu s dekoráciami (1 050 objednávok, ROAS 1,6x → 4,1x)', '/cases/pinterest-ads-home-decor'],
-    ],
+    // Джерела орієнтирів (на сторінці не показуємо, рішення Влада 10.12.2026):
+    // ['cena kliku 0,70–1,50 $, cena 1 000 zobrazení 2,60–5,10 $ (dolný kvartil a medián), medián konverzie 0,8 %: Benchmarketing, Pinterest Ads Benchmarks 2026, prepočítané na eurá', 'https://www.benchmarketing.org/benchmarks/pinterest-ads'],
+    // ['spoľahlivé údaje len pre Európu neexistujú (AdBacklog), preto ide o orientačné čísla', 'https://adbacklog.com/blog/pinterest-ads-benchmarks-2026'],
+    // ['konverzia ≈1,3 % a rast po mesiacoch: náš projekt e-shopu s dekoráciami (1 050 objednávok, ROAS 1,6x → 4,1x)', '/cases/pinterest-ads-home-decor'],
   },
   priceTitle: 'Koľko stojí Pinterest Ads?',
   priceText:

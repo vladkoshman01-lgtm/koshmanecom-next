@@ -39,9 +39,9 @@ export type ServicePageCalculator = {
   /** Чесна примітка: це оцінка, а не прогноз. */
   note: string;
   cta: string;
-  sourcesLabel: string;
+  sourcesLabel?: string;
   /** Джерела орієнтирів: [текст, посилання]; без посилання — наш кейс чи пояснення. */
-  sources: [string, string?][];
+  sources?: [string, string?][];
 };
 
 export type ServicePageExtraSection = {

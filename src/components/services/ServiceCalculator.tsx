@@ -178,7 +178,8 @@ export default function ServiceCalculator({
           </div>
         </div>
 
-        {/* Джерела орієнтирів */}
+        {/* Джерела орієнтирів — лише якщо сторінка хоче їх показати */}
+        {calc.sources?.length ? (
         <div className="mt-8 text-[0.8125rem] leading-[1.6] text-[#777777]">
           <span className="font-semibold text-[#555555]">{calc.sourcesLabel} </span>
           {calc.sources.map(([text, href], i) => (
@@ -199,6 +200,7 @@ export default function ServiceCalculator({
           ))}
           .
         </div>
+        ) : null}
       </div>
     </section>
   );
