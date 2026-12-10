@@ -18,9 +18,9 @@ const pinterestAds: ServicePage = {
   category: 'Реклама',
   categoryKey: 'ads',
   short: 'Pinterest Ads',
-  metaTitle: 'Реклама в Pinterest (Pinterest Ads) для брендів | Koshman Ecom',
+  metaTitle: 'Реклама в Pinterest (Pinterest Ads) | Koshman Ecom',
   metaDescription:
-    'Налаштування і ведення Pinterest Ads для брендів, що продають у ЄС і США: креативи, каталог, аналітика, оптимізація за продажами. Кейси: 17 000 візитів на місяць, ROAS 4,1x.',
+    'Pinterest Ads для брендів, що продають у ЄС і США: налаштування, креативи, каталог, аналітика. Кейси: 17 000 візитів на місяць, ROAS 4,1x.',
   h1: 'Pinterest Ads: реклама в Pinterest для брендів, що продають за кордон',
   lead: 'Налаштовуємо й ведемо Pinterest Ads, щоб ваші товари бачили люди, які вже шукають ідеї для покупки: сукню на весілля, декор для вітальні, подарунок до свят.',
   leadExtra:

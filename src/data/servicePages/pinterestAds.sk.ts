@@ -19,7 +19,7 @@ const pinterestAds: ServicePage = {
   short: 'Pinterest Ads',
   metaTitle: 'Pinterest Ads pre e-shopy a značky | Koshman Ecom',
   metaDescription:
-    'Nastavenie a správa Pinterest Ads pre e-shopy a značky na Slovensku, v Česku a EÚ: kreatívy, katalóg, meranie a optimalizácia podľa predajov. Prípadové štúdie: 17 000 návštev mesačne, ROAS 4,1x.',
+    'Pinterest Ads pre e-shopy na Slovensku, v Česku a EÚ: nastavenie, kreatívy, katalóg a meranie. Prípadové štúdie: 17 000 návštev mesačne, ROAS 4,1x.',
   h1: 'Pinterest Ads pre e-shopy a značky',
   lead: 'Nastavíme a vedieme Pinterest Ads tak, aby vaše produkty videli ľudia, ktorí už hľadajú, čo si kúpia: šaty na svadbu, dekorácie do obývačky, darček na Vianoce.',
   leadExtra:
