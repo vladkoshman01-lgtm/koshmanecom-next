@@ -524,7 +524,7 @@ export const skCaseStudies: Record<string, CaseStudy> = {
       cards: [
         [
           'Obchádzka namiesto Shopify Plus',
-          'Namiesto prechodu na Plus sme B2B postavili na aplikácii SparkLayer. Profesionálky vidia svoje veľkoobchodné ceny a e-shop zostal na bežnom tarife. Plus stojí od 2 300 $ mesačne, takže rozdiel v tarife presahuje 20 000 $ ročne. Dnes Shopify sprístupnil základné B2B aj v bežných tarifoch, no ceny pre konkrétnych zákazníkov sú stále len v Plus.',
+          'Namiesto prechodu na Plus sme B2B postavili na aplikácii SparkLayer. Profesionálky dostanú úroveň (napríklad silver alebo platinum), vidia svoje veľkoobchodné ceny a e-shop zostal na bežnom tarife. Plus stojí od 2 300 $ mesačne, takže rozdiel v tarife presahuje 20 000 $ ročne. Dnes Shopify sprístupnil základné B2B aj v bežných tarifoch, no ceny pre konkrétnych zákazníkov sú stále len v Plus.',
         ],
         [
           'Jeden web pre dve skupiny zákazníkov',

@@ -526,7 +526,7 @@ export const enCaseStudies: Record<string, CaseStudy> = {
       cards: [
         [
           'A workaround instead of Shopify Plus',
-          'Instead of upgrading to Plus, we built B2B on the SparkLayer app. Professionals see their own trade prices, and the store stayed on a standard plan. Plus starts at $2,300 a month, so the difference in plan cost is more than $20,000 a year. Shopify has since opened basic B2B to standard plans, but prices for specific customers are still Plus-only.',
+          'Instead of upgrading to Plus, we built B2B on the SparkLayer app. Professionals get a tier (such as silver or platinum) and see their own trade prices, and the store stayed on a standard plan. Plus starts at $2,300 a month, so the difference in plan cost is more than $20,000 a year. Shopify has since opened basic B2B to standard plans, but prices for specific customers are still Plus-only.',
         ],
         [
           'One site for two audiences',
