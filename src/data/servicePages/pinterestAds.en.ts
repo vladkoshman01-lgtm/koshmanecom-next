@@ -35,7 +35,7 @@ const pinterestAds: ServicePage = {
     ['Format', 'Setup and management'],
     ['Campaigns', 'Awareness, traffic, sales, leads'],
     ['Tracking', 'Pinterest Tag, GA4'],
-    ['Reporting', 'Monthly report and plan'],
+    ['Reporting', 'Client dashboard'],
     ['Markets', 'EU, US, UK, Canada'],
   ],
   areaServed: ['EU', 'US', 'GB', 'CA'],
@@ -193,6 +193,8 @@ const pinterestAds: ServicePage = {
     {
       id: 'management',
       marker: 'check',
+      outroTitle: 'Client reporting dashboard',
+      outro: 'You get access to a dashboard where you can see at any time how your ads perform: spend, impressions, visits, orders or leads, revenue and cost per result. All in plain terms, without complex ad accounts: you see straight away what drives sales and what doesn’t.',
       placement: 'after-included',
       title: 'What Pinterest Ads management includes',
       intro:

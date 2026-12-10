@@ -35,7 +35,7 @@ const pinterestAds: ServicePage = {
     ['Formát', 'Nastavenie a správa'],
     ['Kampane', 'Dosah, návštevnosť, predaje, dopyty'],
     ['Meranie', 'Pinterest Tag, GA4'],
-    ['Reporting', 'Mesačný report a plán'],
+    ['Reporting', 'Klientsky dashboard'],
     ['Trhy', 'Slovensko, Česko, EÚ'],
   ],
   areaServed: ['SK', 'CZ', 'EU'],
@@ -193,6 +193,8 @@ const pinterestAds: ServicePage = {
     {
       id: 'management',
       marker: 'check',
+      outroTitle: 'Reportovací dashboard pre klienta',
+      outro: 'Dostanete prístup k dashboardu, kde kedykoľvek vidíte, ako reklama funguje: výdavky, zobrazenia, návštevy, objednávky či dopyty, tržby a cenu za výsledok. Všetko zrozumiteľne, bez zložitých reklamných účtov: hneď vidíte, čo prináša predaje a čo nie.',
       placement: 'after-included',
       title: 'Čo zahŕňa správa Pinterest Ads',
       intro:
