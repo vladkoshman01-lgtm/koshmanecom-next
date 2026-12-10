@@ -84,6 +84,8 @@ export type ServicePage = {
   stepsCta?: string;
   /** Де стоїть лід-форма: після вартості чи в кінці сторінки (за замовчуванням). */
   leadPosition?: 'after-price' | 'after-faq' | 'end';
+  /** Де стоїть блок експерта: перед FAQ (за замовчуванням) чи після нього. */
+  expertPosition?: 'before-faq' | 'after-faq';
   heroCta?: { primary: string; secondary: string };
   /** Факти в темній картці героя: [підпис, значення]. */
   facts: [string, string][];

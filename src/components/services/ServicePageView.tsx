@@ -382,6 +382,41 @@ export default function ServicePageView({
   const stepsAccent = page.stepsAccent === true;
   const leadAfterPrice = page.leadPosition === 'after-price';
   const leadAfterFaq = page.leadPosition === 'after-faq';
+  const expertAfterFaq = page.expertPosition === 'after-faq';
+  /** Блок експерта послуги — перед FAQ або (за даними сторінки) після нього. */
+  const expert = page.expert ? (
+        <section className="border-b border-[#E4E4E4] bg-white">
+          <div className="shell grid gap-6 py-12 md:grid-cols-[12.5rem_minmax(0,1fr)_auto] md:items-center md:gap-10 md:py-24">
+            {/* Фото фоном, як на сторінці «Про нас»: статичний експорт не має оптимізатора картинок */}
+            <div
+              role="img"
+              aria-label={page.expert.name}
+              className="h-[11.25rem] w-[11.25rem] bg-[#D9D9D9] bg-cover bg-top bg-no-repeat md:h-[12.5rem] md:w-[12.5rem]"
+              style={{ backgroundImage: `url("${page.expert.image}")` }}
+            />
+            <div className="flex flex-col gap-2.5">
+              {showLabels ? <div className={label}>{t.servicePage.expert}</div> : null}
+              <span className="text-[1.375rem] font-bold text-[#222222] md:text-[1.625rem]">
+                {page.expert.name}
+              </span>
+              <span className="text-[0.9375rem] font-semibold text-brand-orange">
+                {page.expert.role}
+              </span>
+              <span className="max-w-[40rem] text-[0.9375rem] leading-[1.55] text-[#555555] md:text-base">
+                {page.expert.bio}
+              </span>
+            </div>
+            <div className="flex">
+              <AnimatedButton
+                variant="outline"
+                onClick={() => openLead(page.short, page.category)}
+              >
+                {t.servicePage.expertCta}
+              </AnimatedButton>
+            </div>
+          </div>
+        </section>
+  ) : null;
   /** Градієнт у кольорах платформи — той самий, що на картках каталогу. */
   const platformBg = g?.colors ? platformGradient(g.colors) : undefined;
 
@@ -813,39 +848,7 @@ export default function ServicePageView({
       {leadAfterPrice ? <React.Fragment key="lead">{lead}</React.Fragment> : null}
 
       {/* Експерт послуги */}
-      {page.expert ? (
-        <section className="border-b border-[#E4E4E4] bg-white">
-          <div className="shell grid gap-6 py-12 md:grid-cols-[12.5rem_minmax(0,1fr)_auto] md:items-center md:gap-10 md:py-24">
-            {/* Фото фоном, як на сторінці «Про нас»: статичний експорт не має оптимізатора картинок */}
-            <div
-              role="img"
-              aria-label={page.expert.name}
-              className="h-[11.25rem] w-[11.25rem] bg-[#D9D9D9] bg-cover bg-top bg-no-repeat md:h-[12.5rem] md:w-[12.5rem]"
-              style={{ backgroundImage: `url("${page.expert.image}")` }}
-            />
-            <div className="flex flex-col gap-2.5">
-              {showLabels ? <div className={label}>{t.servicePage.expert}</div> : null}
-              <span className="text-[1.375rem] font-bold text-[#222222] md:text-[1.625rem]">
-                {page.expert.name}
-              </span>
-              <span className="text-[0.9375rem] font-semibold text-brand-orange">
-                {page.expert.role}
-              </span>
-              <span className="max-w-[40rem] text-[0.9375rem] leading-[1.55] text-[#555555] md:text-base">
-                {page.expert.bio}
-              </span>
-            </div>
-            <div className="flex">
-              <AnimatedButton
-                variant="outline"
-                onClick={() => openLead(page.short, page.category)}
-              >
-                {t.servicePage.expertCta}
-              </AnimatedButton>
-            </div>
-          </div>
-        </section>
-      ) : null}
+      {expertAfterFaq ? null : expert}
 
       {/* FAQ */}
       <section id="faq" className="scroll-mt-16 bg-[#EEEEEE] md:scroll-mt-[5.125rem]">
@@ -912,6 +915,8 @@ export default function ServicePageView({
       </section>
 
       {leadAfterFaq ? <React.Fragment key="lead">{lead}</React.Fragment> : null}
+
+      {expertAfterFaq ? expert : null}
 
       {/* Пов'язані послуги */}
       <section className="bg-white">

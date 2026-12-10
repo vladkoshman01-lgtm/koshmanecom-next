@@ -28,7 +28,8 @@ const pinterestAds: ServicePage = {
   sectionLabels: false,
   stepsAccent: true,
   stepsCta: 'Обговорити Pinterest Ads',
-  leadPosition: 'after-faq',
+  leadPosition: 'after-price',
+  expertPosition: 'after-faq',
   heroCta: { primary: 'Обговорити задачу', secondary: 'Отримати консультацію' },
   facts: [
     ['Формат', 'Налаштування й ведення'],
