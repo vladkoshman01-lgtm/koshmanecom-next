@@ -141,7 +141,8 @@ export type CaseStudy = {
       months: [string, number, string][];
       /** 'ends' — цифри лише на першому й останньому стовпчику; 'all' — на всіх. */
       labels: 'ends' | 'all';
-      format: 'int' | 'x';
+      /** 'pct' — відсоток з одним знаком після коми (1,9%). */
+      format: 'int' | 'x' | 'pct';
       /** «≈» перед першим значенням (воно округлене). */
       approxFirst?: boolean;
       /** «≈» перед усіма значеннями. */
