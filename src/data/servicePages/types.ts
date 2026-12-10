@@ -23,8 +23,19 @@ export type ServicePageCalculator = {
   defaults: { budget: number; aov: number; cr: number };
   /** Діапазон ціни кліку в € [нижня, верхня] — з публічних бенчмарків (див. sources). */
   cpcRange: [number, number];
+  /** Діапазон ціни 1 000 показів у € — для охоплення. */
+  cpmRange: [number, number];
+  /** Етапи прогнозу: [підпис, множник ефективності відносно місяця 1] — за кривою нашого кейсу. */
+  growth: [string, number][];
   resultsTitle: string;
-  results: { clicks: string; orders: string; revenue: string; perEuro: string };
+  results: { impressions: string; clicks: string; orders: string; perEuro: string };
+  stagesTitle: string;
+  /** Підпис під етапами (одиниця виміру). */
+  stagesUnit: string;
+  /** Текст окупності; {stage} — підпис етапу. */
+  paybackFrom: string;
+  /** Коли за прогнозом не окупається навіть на останньому етапі. */
+  paybackNo: string;
   /** Чесна примітка: це оцінка, а не прогноз. */
   note: string;
   cta: string;
