@@ -122,6 +122,8 @@ export type CaseStudy = {
     pinsCaption?: string;
     pinsNote?: string;
   };
+  /** Як виглядає результат: широкі мокапи сайту (ноутбук/телефон) з підписами — окрема світла секція. */
+  showcase?: { title: string; text?: string; items: { src: string; alt: string; caption: string; ratio?: string }[] };
   /** Типи кампаній — окрема світла секція. */
   campaigns?: { title: string; items: [string, string][] };
   results: {
@@ -139,7 +141,8 @@ export type CaseStudy = {
       months: [string, number, string][];
       /** 'ends' — цифри лише на першому й останньому стовпчику; 'all' — на всіх. */
       labels: 'ends' | 'all';
-      format: 'int' | 'x';
+      /** 'pct' — відсоток з одним знаком після коми (1,9%). */
+      format: 'int' | 'x' | 'pct';
       /** «≈» перед першим значенням (воно округлене). */
       approxFirst?: boolean;
       /** «≈» перед усіма значеннями. */

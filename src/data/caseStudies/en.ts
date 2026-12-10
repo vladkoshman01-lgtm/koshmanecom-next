@@ -11,6 +11,7 @@ import { ukCaseStudies } from './uk';
 const wed = ukCaseStudies['pinterest-ads-wedding-dresses'];
 const decor = ukCaseStudies['pinterest-ads-home-decor'];
 const etsy = ukCaseStudies['etsy-jewelry-shop-seo'];
+const bbp = ukCaseStudies['shopify-b2b-beauty-supplies'];
 
 /** Same pins in the same order, with alt text in English. */
 function withAlts(pins: CaseStudy['solution']['pins'], alts: string[]) {
@@ -459,5 +460,137 @@ export const enCaseStudies: Record<string, CaseStudy> = {
     ],
     leadTitle: 'Want to grow your Etsy shop the same way?',
     leadText: 'We’ll look at your shop, listings and niche and show you what’s stopping Etsy from showing your products.',
+  },
+
+  // English version: EU/UK/US Shopify merchants. Keywords (US): shopify b2b 1,000/mo, shopify wholesale 390, shopify tiered pricing 110, shopify plus b2b 110, shopify b2b without plus 20.
+  'shopify-b2b-beauty-supplies': {
+    ...bbp,
+    metaTitle: 'Shopify B2B Without Plus: Wholesale Case Study | Koshman Ecom',
+    metaDescription:
+      'Shopify B2B and wholesale without Shopify Plus: a trade portal for nail techs with tiered discounts and +58% monthly sales.',
+    keywords:
+      'Shopify B2B, Shopify wholesale, Shopify B2B without Plus, Shopify tiered pricing, Shopify wholesale portal, Shopify Plus alternative, Shopify case study',
+    breadcrumb: 'Shopify B2B for a nail supplies store',
+    h1: 'Shopify B2B case study: +58% sales after launching wholesale for nail techs',
+    lead: 'A new site, a trade portal with discounts of up to 25% and +58% monthly sales for a nail supplies store in Slovakia.',
+    tags: ['Shopify', 'B2B', 'Beauty', 'Slovakia'],
+    summary:
+      'In four months we rebuilt the store: a new design, a clear catalogue and a B2B portal where nail techs sign up and buy at their own prices. After launch, monthly sales grew by 58% and salons and nail techs now bring in a quarter of revenue. All without moving to Shopify Plus, which would have cost over $20,000 a year.',
+    facts: [
+      ['Client', 'Professional nail supplies store'],
+      ['Market', 'Slovakia'],
+      ['What we did', 'design, catalogue, B2B portal, trade landing page, integrations'],
+      ['Period', 'March – July 2026, then monthly support'],
+    ],
+    cover: { ...bbp.cover, alt: 'Nail supplies store on Shopify after the rebuild: homepage, B2B landing page and trade discounts on mobile' },
+    og: {
+      title: 'Shopify B2B without Plus',
+      subtitle: 'Nail supplies · +58% monthly sales · a quarter of revenue from B2B',
+    },
+    metrics: [
+      ['+58%', 'monthly sales after launch'],
+      ['25%', 'of revenue from salons and nail techs'],
+      ['2.4%', 'store conversion rate in November'],
+      ['$20,000+', 'a year saved on the plan'],
+    ],
+    task: {
+      title: 'What the client needed',
+      paragraphs: [
+        'Many of the store’s customers are professionals: nail technicians and salons who buy gel polishes, bases and tools regularly and in bulk. They need their own prices, fast ordering and a store that feels made for them.',
+        'At the time, full B2B on Shopify meant Shopify Plus, starting at $2,300 a month. The client asked for a setup that gives professionals everything they need without that fee, plus a fresh look for the site and a tidy catalogue.',
+      ],
+    },
+    solution: {
+      ...bbp.solution,
+      title: 'What we did',
+      steps: {
+        ...bbp.solution.steps,
+        title: 'How the project ran',
+        badge: 'monthly support',
+        items: [
+          ['B2B system', 'A trade portal on SparkLayer: sign-up, status approval via the b2b_verified customer tag and a dedicated product template with trade prices.', 'key'],
+          ['B2B landing page and blocks', 'A page for nail techs with a sign-up form, plus blocks in the retail store that lead professionals to the trade terms.', 'edit'],
+          ['UX and catalogue', 'Catalogue filters, a new product page, a refreshed homepage and mobile version: buying is easier on any device.', 'brush'],
+          ['Technical optimisation', 'We fixed the bugs that had built up on the site, so the store is faster and more stable. We now look after it with monthly support.', 'settings'],
+        ],
+      },
+      cards: [
+        ['A workaround instead of Shopify Plus', 'We built B2B on the SparkLayer app and the store stayed on a standard plan. The difference from Plus is over $20,000 a year, and that money now works for the business instead of a subscription.'],
+        ['Discounts that grow with the customer', 'The more a nail tech orders, the higher their tier: 15%, 20% or 25% depending on order totals. A reason to come back here rather than to the shop next door.'],
+      ],
+    },
+    showcase: {
+      title: 'What the store looks like now',
+      text: 'One site for two audiences: retail shoppers see a normal store, and professionals see their own prices once they log in.',
+      items: [
+        { src: '/cases/beauty-b2b-hero.webp', alt: 'B2B landing page of a nail supplies store on Shopify, first screen', caption: 'B2B landing page: the first screen for salons and nail techs.' },
+        { src: '/cases/beauty-b2b-tiers.webp', alt: 'Trade discount tiers of 15%, 20% and 25% on a Shopify store', caption: 'Discount tiers: the higher the order total, the bigger the discount.' },
+        { src: '/cases/beauty-b2b-steps.webp', alt: 'Five steps to a B2B partnership on a Shopify store', caption: 'Five simple steps from sign-up to the first wholesale order.' },
+        { src: '/cases/beauty-catalog.webp', alt: 'Gel polish catalogue with availability, price and brand filters on Shopify', caption: 'The new catalogue with brand, price and availability filters.' },
+      ],
+    },
+    results: {
+      ...bbp.results,
+      title: 'What we promised and what the client got',
+      items: [
+        ['A clear path for professionals.', 'A landing page, a sign-up form and five steps from registration to the first wholesale order.'],
+        ['More wholesale orders.', 'The B2B share of sales grew from 9% to 25%, and a wholesale order is 2.4 times the retail one.'],
+        ['A better conversion rate.', 'Up from 1.6% to 1.9% on average, and 2.4% in November.'],
+        ['More sales.', '+58% a month in August – November vs January – February, and +41% orders.'],
+        ['Less work for managers.', 'A manager just approves a nail tech’s status, and the system handles prices and discounts.'],
+        ['A faster, more stable store.', 'We fixed the bugs that had built up on the site before us.'],
+      ],
+      chart: {
+        label: 'Store conversion rate by month, 2026',
+        alt: 'Conversion rate of a nail supplies store on Shopify grew to 2.4% in November 2026 after the new site and B2B launch',
+        growth: '2.4%',
+        months: [
+          ['Jan', 1.7, 'Jan'],
+          ['Feb', 1.5, 'Feb'],
+          ['Mar', 1.4, 'Mar'],
+          ['Apr', 0.7, 'Apr'],
+          ['May', 1.6, 'May'],
+          ['Jun', 0.8, 'Jun'],
+          ['Jul', 1.8, 'Jul'],
+          ['Aug', 1.6, 'Aug'],
+          ['Sep', 1.8, 'Sep'],
+          ['Oct', 1.9, 'Oct'],
+          ['Nov', 2.4, 'Nov'],
+        ],
+        labels: 'ends',
+        format: 'pct',
+        table: ['Month', 'Conversion rate'],
+      },
+    },
+    insights: {
+      title: 'What we learned',
+      intro: 'Three lessons we now bring to every Shopify B2B build.',
+      items: [
+        ['You don’t always need the expensive plan', 'First we work out what the business actually needs. Trade prices, a portal and quick ordering often work perfectly well on a standard plan with the right app.', 'key'],
+        ['Wholesale sells when it’s visible', 'A professional should see the terms and the sign-up button straight away. That’s why we built the landing page together with the portal, not later.', 'store'],
+        ['Discount tiers work like a loyalty programme', 'Nail techs order more to reach the next tier. The average wholesale order here is 2.4 times the retail one.', 'scale'],
+      ],
+    },
+    conclusion: {
+      title: 'Conclusion',
+      text: 'B2B on Shopify doesn’t have to mean an expensive plan. We built a setup around the client’s needs, and the store gained a steady new sales channel while the money that would have gone on Plus stayed in the business.',
+      ctaLabel: 'Discuss a Shopify project',
+    },
+    serviceLink: {
+      text: 'Planning wholesale and retail on one site?',
+      label: 'Shopify store development and support',
+      href: '/services/shopify',
+    },
+    faqTitle: 'Shopify B2B: frequently asked questions',
+    faq: [
+      ['Can you run B2B on Shopify without Shopify Plus?', 'Yes. Basic B2B is now available on the Basic, Grow and Advanced plans, and B2B apps cover more flexible setups such as tiered discounts for different customer groups. In this case study we launched a trade portal on a standard plan.'],
+      ['What does a trade customer get on a site like this?', 'Once registered and approved, a nail tech sees their own prices and discount tier and orders from the same store as retail shoppers.'],
+      ['How long does a store rebuild with B2B take?', 'Here the work ran from March to July 2026. Timing depends on catalogue size, design and the number of integrations.'],
+      ['Will a rebuild affect sales?', 'Sales can dip for a while during big changes, so we plan the work together with the client. Here, after launch, monthly sales settled at 1.4 to 1.9 times the pre-project level.'],
+      ['When is Shopify Plus worth it?', 'When a business needs prices and catalogues for specific companies, advanced payments or high volumes. That’s when Plus pays for itself. Until then, we check whether a standard plan with apps will do.'],
+      ['What happens after launch?', 'We stay on for monthly support: improvements and further development of the site. The store keeps growing instead of freezing after handover.'],
+    ],
+    leadTitle: 'Want wholesale and retail in one Shopify store?',
+    leadText: 'Tell us about your store and your trade customers, and we’ll show you how to do it without overpaying for a plan.',
   },
 };
