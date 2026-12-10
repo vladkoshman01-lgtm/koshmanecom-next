@@ -35,7 +35,7 @@ const pinterestAds: ServicePage = {
     ['Formát', 'Nastavenie a správa'],
     ['Kampane', 'Dosah, návštevnosť, predaje, dopyty'],
     ['Meranie', 'Pinterest Tag, GA4'],
-    ['Reporting', 'Mesačný report a plán'],
+    ['Reporting', 'Klientsky dashboard'],
     ['Trhy', 'Slovensko, Česko, EÚ'],
   ],
   areaServed: ['SK', 'CZ', 'EU'],
@@ -182,7 +182,7 @@ const pinterestAds: ServicePage = {
       placement: 'after-tldr',
       title: 'Čo je Pinterest Ads?',
       intro:
-        'Pinterest Ads je reklamná platforma Pinterestu. Propagované piny sa zobrazujú vo vyhľadávaní, v domovskom feede a pri podobných pinoch a vyzerajú ako bežné nápady.\n\nNa Pinterest ľudia neprichádzajú pre zábavu, ale hľadať: čo si obliecť na svadbu, ako zariadiť obývačku, čo darovať mame. Človek už rozmýšľa o nákupe — stačí mu vo vhodnej chvíli ukázať váš produkt.',
+        'Pinterest Ads je reklamná platforma Pinterestu. Propagované piny sa zobrazujú vo vyhľadávaní, v domovskom feede a pri podobných pinoch a vyzerajú ako bežné nápady.\n\nNa Pinterest ľudia neprichádzajú pre zábavu, ale hľadať: čo si obliecť na svadbu, ako zariadiť obývačku, čo darovať mame. Človek už rozmýšľa o nákupe — stačí mu vo vhodnej chvíli ukázať váš produkt.\n\nJe to veľký kanál: 661 mil. ľudí mesačne, viac ako 80 mld. vyhľadávaní za mesiac a viac ako polovica z nich je komerčných, teda človek hľadá, čo si kúpi. A 96 % vyhľadávaní je bez názvu značky: zákazník sa ešte nerozhodol, od koho kúpi, a môže si vybrať vás.',
       variant: 'cards',
       items: [
         ['Vyhľadávanie', 'Človek zadá „boho svadobné šaty“ alebo „dekorácie do obývačky“ a medzi výsledkami uvidí váš pin.'],
@@ -193,6 +193,8 @@ const pinterestAds: ServicePage = {
     {
       id: 'management',
       marker: 'check',
+      outroTitle: 'Reportovací dashboard pre klienta',
+      outro: 'Dostanete prístup k dashboardu, kde kedykoľvek vidíte, ako reklama funguje: výdavky, zobrazenia, návštevy, objednávky či dopyty, tržby a cenu za výsledok. Všetko zrozumiteľne, bez zložitých reklamných účtov: hneď vidíte, čo prináša predaje a čo nie.',
       placement: 'after-included',
       title: 'Čo zahŕňa správa Pinterest Ads',
       intro:

@@ -35,7 +35,7 @@ const pinterestAds: ServicePage = {
     ['Format', 'Setup and management'],
     ['Campaigns', 'Awareness, traffic, sales, leads'],
     ['Tracking', 'Pinterest Tag, GA4'],
-    ['Reporting', 'Monthly report and plan'],
+    ['Reporting', 'Client dashboard'],
     ['Markets', 'EU, US, UK, Canada'],
   ],
   areaServed: ['EU', 'US', 'GB', 'CA'],
@@ -182,7 +182,7 @@ const pinterestAds: ServicePage = {
       placement: 'after-tldr',
       title: 'What are Pinterest Ads?',
       intro:
-        'Pinterest Ads is Pinterest’s advertising platform. Promoted pins appear in search, in the home feed and next to similar pins, and look like regular ideas.\n\nPeople don’t come to Pinterest to kill time. They come to look for something: what to wear to a wedding, how to style a living room, what to get mom. They’re already thinking about buying — you just need to show them your product at the right moment.',
+        'Pinterest Ads is Pinterest’s advertising platform. Promoted pins appear in search, in the home feed and next to similar pins, and look like regular ideas.\n\nPeople don’t come to Pinterest to kill time. They come to look for something: what to wear to a wedding, how to style a living room, what to get mom. They’re already thinking about buying — you just need to show them your product at the right moment.\n\nIt’s a big channel: 661 million people a month and over 80 billion searches a month, more than half of them commercial, meaning people are looking for something to buy. And 96% of searches have no brand name: shoppers haven’t chosen who to buy from yet, so they can choose you.',
       variant: 'cards',
       items: [
         ['Search', 'Someone types “boho wedding dress” or “living room decor” and sees your pin among the results.'],
@@ -193,6 +193,8 @@ const pinterestAds: ServicePage = {
     {
       id: 'management',
       marker: 'check',
+      outroTitle: 'Client reporting dashboard',
+      outro: 'You get access to a dashboard where you can see at any time how your ads perform: spend, impressions, visits, orders or leads, revenue and cost per result. All in plain terms, without complex ad accounts: you see straight away what drives sales and what doesn’t.',
       placement: 'after-included',
       title: 'What Pinterest Ads management includes',
       intro:
