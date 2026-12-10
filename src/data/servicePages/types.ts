@@ -11,6 +11,39 @@
  *
  * Усі поля опціональні: сторінка сама вирішує, чи їй такий блок потрібен.
  */
+/** Простий калькулятор-оцінка на сторінці послуги. Цифри — діапазоном, з джерелами. */
+export type ServicePageCalculator = {
+  title: string;
+  intro: string;
+  budgetLabel: string;
+  aovLabel: string;
+  crLabel: string;
+  crHint?: string;
+  /** Значення за замовчуванням: бюджет €, середній чек €, конверсія сайту %. */
+  defaults: { budget: number; aov: number; cr: number };
+  /** Діапазон ціни кліку в € [нижня, верхня] — з публічних бенчмарків (див. sources). */
+  cpcRange: [number, number];
+  /** Діапазон ціни 1 000 показів у € — для охоплення. */
+  cpmRange: [number, number];
+  /** Етапи прогнозу: [підпис, множник ефективності відносно місяця 1] — за кривою нашого кейсу. */
+  growth: [string, number][];
+  resultsTitle: string;
+  results: { impressions: string; clicks: string; orders: string; perEuro: string };
+  stagesTitle: string;
+  /** Підпис під етапами (одиниця виміру). */
+  stagesUnit: string;
+  /** Текст окупності; {stage} — підпис етапу. */
+  paybackFrom: string;
+  /** Коли за прогнозом не окупається навіть на останньому етапі. */
+  paybackNo: string;
+  /** Чесна примітка: це оцінка, а не прогноз. */
+  note: string;
+  cta: string;
+  sourcesLabel?: string;
+  /** Джерела орієнтирів: [текст, посилання]; без посилання — наш кейс чи пояснення. */
+  sources?: [string, string?][];
+};
+
 export type ServicePageExtraSection = {
   /** Якор секції — на неї можна посилатися зсередини сторінки. */
   id?: string;
@@ -83,7 +116,11 @@ export type ServicePage = {
   /** Кнопка під етапами — відкриває попап заявки. */
   stepsCta?: string;
   /** Де стоїть лід-форма: після вартості чи в кінці сторінки (за замовчуванням). */
-  leadPosition?: 'after-price' | 'end';
+  leadPosition?: 'after-price' | 'after-faq' | 'end';
+  /** Тема лід-форми сторінки: світла (за замовчуванням) чи темна — щоб не зливалася з сусідніми блоками. */
+  leadTheme?: 'dark' | 'light';
+  /** Де стоїть блок експерта: перед FAQ (за замовчуванням) чи після нього. */
+  expertPosition?: 'before-faq' | 'after-faq';
   heroCta?: { primary: string; secondary: string };
   /** Факти в темній картці героя: [підпис, значення]. */
   facts: [string, string][];
@@ -108,6 +145,8 @@ export type ServicePage = {
   /** Порівняння: [критерій, самостійно, з агенцією]. */
   compare?: [string, string, string][];
   compareColumns?: [string, string];
+  /** Калькулятор-оцінка після блоку вартості. */
+  calculator?: ServicePageCalculator;
   priceTitle: string;
   priceText: string;
   /** Підпис кнопки в блоці вартості; без поля — загальний зі словника. */

@@ -55,7 +55,7 @@ export default async function Page({
       <ServicePageView
         page={page}
         lead={<LeadForm
-            theme="light"
+            theme={page.leadTheme ?? 'light'}
             title={page.leadTitle}
             subtitle={page.leadText}
             submitLabel={page.leadSubmit}

@@ -1,4 +1,5 @@
 import type { ServicePage } from './types';
+import pinterestAds from './pinterestAds.sk';
 
 /**
  * Slovenské texty stránok jednotlivých služieb.
@@ -983,7 +984,7 @@ const etsy: ServicePage = {
     ['Stratégia a plán rozvoja', 'Audit Etsy', 'Analýza obchodu, konkurencie a plán ďalšieho rastu na Etsy.', '/services#strategy'],
     ['Prípadová štúdia', 'Etsy obchod s módnymi šperkami', 'Príklad práce s existujúcim Etsy obchodom, listingami, SEO a štruktúrou obchodu.', '/cases/etsy-jewelry-shop-seo'],
     ['Reklama', 'Reklama na marketplace', 'Etsy Ads a ďalšie reklamné aktivity — po príprave listingov.', '/services#ads'],
-    ['Pinterest', 'Pinterest pre Etsy', 'Externá návštevnosť na Etsy obchod cez piny, nástenky a reklamu.', '/services#pinterest'],
+    ['Pinterest', 'Pinterest pre Etsy', 'Externá návštevnosť na Etsy obchod cez piny, nástenky a reklamu.', '/services/pinterest-ads'],
     ['Nástroje', 'Kalkulačka zisku na Etsy', 'Koľko vám zostane z predaja po poplatkoch Etsy, doprave a nákladoch.', '/kalkulyator-prybutku-etsy'],
   ],
   extraSections: [
@@ -1154,6 +1155,7 @@ export const skServicePages: Record<string, ServicePage> = {
   [shopify.slug]: shopify,
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
+  [pinterestAds.slug]: pinterestAds,
 };
 
 export default skServicePages;

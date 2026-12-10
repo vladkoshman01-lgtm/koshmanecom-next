@@ -193,8 +193,41 @@ const etsy: ServicePageGraphics = {
   stack: [],
 };
 
+const pinterestAds: ServicePageGraphics = {
+  logo: si('pinterest'),
+  // Без кольорів платформи — фірмовий помаранчевий, як на інших сторінках
+  // Візуальний продукт, бренди з Meta/Google, B2B, сезонні покупки, нові ринки, діючі акаунти
+  forWhom: [PATHS.image, PATHS.mega, PATHS.building, PATHS.calendar, PATHS.globe, PATHS.gauge],
+  // Аудит і прогноз, ринки й аудиторії, Tag і GA4, каталог, креативи, структура, перевірка, звіт
+  included: [
+    PATHS.target,
+    PATHS.map,
+    PATHS.chart,
+    PATHS.grid,
+    PATHS.image,
+    PATHS.layers,
+    PATHS.checkCircle,
+    PATHS.clipboard,
+  ],
+  // Заявка, консультація, прогноз і план, запуск і оптимізація
+  steps: [PATHS.send, PATHS.phone, PATHS.calculator, PATHS.trend],
+  // Кейс сукні, кейс декору, Shopify/Etsy, Google Ads/Shopify, image resizer
+  related: [PATHS.trend, PATHS.cart, PATHS.store, PATHS.mega, PATHS.image],
+  sections: {
+    // Пошук, домашня стрічка, товарні піни
+    'what-is-pinterest-ads': [PATHS.search, PATHS.grid, PATHS.cart],
+    // Охоплення, трафік, продажі з каталогу, заявки
+    'campaign-types': [PATHS.play, PATHS.trend, PATHS.cart, PATHS.mail],
+  },
+  stack: [
+    ['Pinterest', si('pinterest')],
+    ['Google Analytics', si('googleanalytics')],
+  ],
+};
+
 export const SERVICE_PAGE_GRAPHICS: Record<string, ServicePageGraphics> = {
   shopify,
   'google-ads': googleAds,
   etsy,
+  'pinterest-ads': pinterestAds,
 };

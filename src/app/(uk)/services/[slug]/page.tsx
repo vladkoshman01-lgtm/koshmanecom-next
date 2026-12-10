@@ -42,7 +42,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <ServicePageView
         page={page}
         lead={<LeadForm
-            theme="light"
+            theme={page.leadTheme ?? 'light'}
             title={page.leadTitle}
             subtitle={page.leadText}
             submitLabel={page.leadSubmit}
