@@ -197,6 +197,7 @@ const shopify: ServicePage = {
   ],
   relatedTitle: 'Súvisiace služby',
   related: [
+    ['Prípadová štúdia', 'B2B e-shop na Shopify bez Plus', 'E-shop s materiálmi na nechty: maloobchod aj veľkoobchod na jednom webe, +58 % tržieb mesačne.', '/cases/shopify-b2b-beauty-supplies'],
     [
       'Reklama',
       'Google Ads pre e-shopy',

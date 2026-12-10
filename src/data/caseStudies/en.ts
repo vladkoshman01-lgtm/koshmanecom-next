@@ -11,6 +11,7 @@ import { ukCaseStudies } from './uk';
 const wed = ukCaseStudies['pinterest-ads-wedding-dresses'];
 const decor = ukCaseStudies['pinterest-ads-home-decor'];
 const etsy = ukCaseStudies['etsy-jewelry-shop-seo'];
+const bbp = ukCaseStudies['shopify-b2b-beauty-supplies'];
 
 /** Same pins in the same order, with alt text in English. */
 function withAlts(pins: CaseStudy['solution']['pins'], alts: string[]) {
@@ -459,5 +460,140 @@ export const enCaseStudies: Record<string, CaseStudy> = {
     ],
     leadTitle: 'Want to grow your Etsy shop the same way?',
     leadText: 'We’ll look at your shop, listings and niche and show you what’s stopping Etsy from showing your products.',
+  },
+
+  // English version: EU/UK/US Shopify merchants. Keywords (US): shopify b2b 1,000/mo, shopify wholesale 390, shopify tiered pricing 110, shopify plus b2b 110, shopify b2b without plus 20.
+  'shopify-b2b-beauty-supplies': {
+    ...bbp,
+    metaTitle: 'Shopify B2B Without Plus: Wholesale Case Study | Koshman Ecom',
+    metaDescription:
+      'How we set up Shopify B2B and wholesale without Shopify Plus for a nail supplies store: tiered trade pricing, a new design and +58% monthly sales.',
+    keywords:
+      'Shopify B2B, Shopify wholesale, Shopify B2B without Plus, Shopify tiered pricing, Shopify wholesale portal, Shopify Plus alternative, Shopify case study',
+    breadcrumb: 'Shopify B2B for a nail supplies store',
+    h1: 'Shopify B2B case study: wholesale and retail in one store, without Shopify Plus',
+    lead: 'How we rebuilt a professional nail supplies store and launched trade accounts for nail technicians and salons without moving to a $2,300-a-month plan.',
+    tags: ['Shopify', 'B2B', 'Beauty', 'Slovakia'],
+    summary:
+      'A Slovak store selling professional nail supplies serves both everyday shoppers and nail technicians and salons. Professionals need their own prices, but native B2B on Shopify was Plus-only at the time. We found a way around it: a wholesale portal built on a dedicated B2B app, a new design and categories, and a landing page for professionals. Four months after launch, monthly sales were up 58% and B2B brings in a quarter of revenue.',
+    facts: [
+      ['Client', 'Professional nail supplies store'],
+      ['Market', 'Slovakia'],
+      ['What we did', 'design, categories, B2B portal, trade landing page, integrations'],
+      ['Period', 'March – July 2026, then monthly support'],
+    ],
+    cover: { ...bbp.cover, alt: 'Nail supplies store on Shopify: monthly sales up 58% after the rebuild and B2B launch' },
+    heroVisual: {
+      type: 'stats',
+      total: '+58%',
+      label: 'monthly sales after the rebuild and B2B launch',
+      badge: '×1.9',
+      seriesLabel: 'Monthly sales, January – February = 100',
+      series: [['Jan–Feb', 100], ['Mar', 46], ['Apr', 64], ['May', 59], ['Jun', 68], ['Jul', 143], ['Aug', 155], ['Sep', 145], ['Oct', 144], ['Nov', 188]],
+      rows: [['conversion rate', '1.6% → 1.9%'], ['B2B share', '9% → 25%'], ['average order', '+15%']],
+    },
+    og: {
+      title: 'Shopify B2B without Plus',
+      subtitle: 'Nail supplies · +58% monthly sales · a quarter of revenue from B2B',
+    },
+    metrics: [
+      ['+58%', 'monthly sales (August – November vs January – February)'],
+      ['25%', 'of revenue now comes from the B2B portal'],
+      ['1.9%', 'store conversion rate, 2.4% in November'],
+      ['$20,000+', 'a year not spent on Shopify Plus'],
+    ],
+    task: {
+      title: 'Wholesale and retail in one store',
+      paragraphs: [
+        'The client sells gel polishes, bases, UV lamps and tools from brands such as DNKa and Staleks. There are two kinds of customers: people doing their nails at home, and nail technicians and salons who buy regularly and in larger quantities. Professionals need their own prices, fast reordering and a store that clearly has them in mind.',
+        'The store already ran on Shopify, but it looked like an ordinary shop window: confusing categories, a basic wholesale pricing app and no dedicated page for professionals. Full native B2B on Shopify was only available on Shopify Plus at the time, starting at $2,300 a month. For a small store that would have cost more than the rest of its marketing.',
+      ],
+    },
+    solution: {
+      ...bbp.solution,
+      title: 'What we did',
+      steps: {
+        ...bbp.solution.steps,
+        title: '6 steps from audit to launch',
+        badge: 'monthly support',
+        items: [
+          ['Store audit', 'We looked at how retail shoppers and professionals search for products, where they get lost and what stops them from ordering.', 'search'],
+          ['New categories', 'We rebuilt the catalogue the way a buyer thinks: by product type, brand and task. Finding the right base or nail drill is now easier.', 'settings'],
+          ['New design', 'We refreshed the look of the store: cleaner product cards, clearer navigation and more trust from the first screen.', 'brush'],
+          ['B2B portal without Plus', 'We set up a wholesale portal on a dedicated B2B app: a nail tech registers, gets a tier and sees their own prices right on the site.', 'key'],
+          ['Trade landing page', 'We built a dedicated page for nail technicians and salons: what they get, how to open a trade account and on what terms. Now every channel has somewhere to send professionals.', 'edit'],
+          ['Integrations and support', 'We connected the services the store needed and stayed on for monthly support: improvements, new features to lift order value and marketing advice.', 'handoff'],
+        ],
+      },
+      cards: [
+        [
+          'A workaround instead of Shopify Plus',
+          'Instead of upgrading to Plus, we built B2B on the SparkLayer app. Professionals get tiers with different prices, and the store stayed on a standard plan. The difference between the plans is more than $20,000 a year. Shopify has since opened basic B2B to standard plans, but prices for specific customers are still Plus-only.',
+        ],
+        [
+          'One site for two audiences',
+          'A retail shopper sees a normal store. A professional logs in and sees their own prices and tier. No second site, no second catalogue, no duplicate stock.',
+        ],
+      ],
+    },
+    results: {
+      ...bbp.results,
+      title: 'Results four months after launch',
+      items: [
+        ['+58% monthly sales', 'in August – November vs January – February 2026.'],
+        ['+41% monthly orders', 'and a 15% higher average order.'],
+        ['Conversion rate up from 1.6% to 1.9%,', '2.4% in November.'],
+        ['B2B share up from 9% to 25%:', 'nail techs and salons now bring in a quarter of revenue.'],
+        ['The average B2B order', 'is about 2.4 times the retail one.'],
+        ['Over $20,000 a year', 'not spent on Shopify Plus.'],
+      ],
+      chart: {
+        ...bbp.results.chart,
+        label: 'Monthly sales vs January – February 2026',
+        alt: 'Sales of a nail supplies store on Shopify: a dip during the March – June rebuild and growth to 1.9x by November 2026',
+        months: [
+          ['March', 0.5, 'Mar'],
+          ['April', 0.6, 'Apr'],
+          ['May', 0.6, 'May'],
+          ['June', 0.7, 'Jun'],
+          ['July', 1.4, 'Jul'],
+          ['August', 1.6, 'Aug'],
+          ['September', 1.5, 'Sep'],
+          ['October', 1.4, 'Oct'],
+          ['November', 1.9, 'Nov'],
+        ],
+        table: ['Month', 'Sales vs January – February'],
+      },
+    },
+    insights: {
+      title: 'What we learned',
+      intro: 'Three lessons from this project that we now bring to every Shopify B2B build.',
+      items: [
+        ['You don’t always need the expensive plan', 'Before recommending Shopify Plus, we work out what the business actually needs. Tiered pricing, a wholesale portal and quick ordering often work fine on a standard plan with the right app.', 'key'],
+        ['Professionals need their own page', 'Trade prices only sell when a professional can see the terms and knows how to sign up. After the trade landing page went live, the B2B share of sales grew from 9% to 25%.', 'store'],
+        ['Sales can dip during a rebuild', 'From March to June, while we rebuilt the store, sales were lower. We say so upfront and plan the launch away from peak season.', 'clock'],
+      ],
+    },
+    conclusion: {
+      title: 'Conclusion',
+      text: 'B2B on Shopify doesn’t have to mean an expensive plan. A small store can sell to retail customers and professionals from one site if the setup fits its needs. Here it brought sales growth and a steady new channel, and the money that would have gone on Plus stayed in the business.',
+      ctaLabel: 'Discuss a Shopify project',
+    },
+    serviceLink: {
+      text: 'Planning wholesale and retail on one site?',
+      label: 'Shopify store development and support',
+      href: '/services/shopify',
+    },
+    faqTitle: 'Shopify B2B: frequently asked questions',
+    faq: [
+      ['Can you run B2B on Shopify without Shopify Plus?', 'Yes. Basic B2B is now available on the Basic, Grow and Advanced plans, and B2B apps cover more flexible setups such as price tiers for different customer groups. In this case study we launched a wholesale portal on a standard plan.'],
+      ['What does a trade customer get on a site like this?', 'Once registered and approved, a nail technician sees their own prices and discount tier and orders from the same store as retail shoppers.'],
+      ['How long does a store rebuild with B2B take?', 'Here it took about four months from audit to launch, March to July 2026. Timing depends on catalogue size, design and the number of integrations.'],
+      ['Does the store go offline during the rebuild?', 'No, the store keeps trading the whole time. Sales can dip during big changes, though, so we plan the launch outside peak season.'],
+      ['When is Shopify Plus worth it?', 'When a business needs prices and catalogues for specific companies, advanced payments or high volumes. That’s when Plus pays for itself. Until then, we check whether a standard plan with apps will do.'],
+      ['What happens after launch?', 'We stay on for monthly support: improvements, new features for order value and upsells, and marketing advice. The store keeps growing instead of freezing after handover.'],
+    ],
+    leadTitle: 'Want wholesale and retail in one Shopify store?',
+    leadText: 'Tell us about your store and your trade customers, and we’ll show you how to do it without overpaying for a plan.',
   },
 };

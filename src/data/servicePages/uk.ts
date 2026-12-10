@@ -192,6 +192,7 @@ const shopify: ServicePage = {
   ],
   relatedTitle: "Пов'язані послуги",
   related: [
+    ['Кейс', 'B2B на Shopify без тарифу Plus', 'Магазин манікюрних матеріалів: опт і роздріб на одному сайті, +58% продажів на місяць.', '/cases/shopify-b2b-beauty-supplies'],
     [
       'Реклама',
       'Google Ads для інтернет-магазину',

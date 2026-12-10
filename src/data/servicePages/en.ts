@@ -193,6 +193,7 @@ const shopify: ServicePage = {
   ],
   relatedTitle: 'Related services',
   related: [
+    ['Case study', 'Shopify B2B without Plus', 'Nail supplies store: wholesale and retail on one site, +58% monthly sales.', '/cases/shopify-b2b-beauty-supplies'],
     [
       'Advertising',
       'Google Ads for ecommerce',
