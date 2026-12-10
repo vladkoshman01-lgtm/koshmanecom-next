@@ -27,7 +27,7 @@ const pinterestAds: ServicePage = {
   sectionLabels: false,
   stepsAccent: true,
   stepsCta: 'Discuss Pinterest Ads',
-  leadPosition: 'after-price',
+  leadPosition: 'after-faq',
   heroCta: { primary: 'Discuss your project', secondary: 'Free consultation' },
   facts: [
     ['Format', 'Setup and management'],

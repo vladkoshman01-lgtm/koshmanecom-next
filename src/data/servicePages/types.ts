@@ -83,7 +83,7 @@ export type ServicePage = {
   /** Кнопка під етапами — відкриває попап заявки. */
   stepsCta?: string;
   /** Де стоїть лід-форма: після вартості чи в кінці сторінки (за замовчуванням). */
-  leadPosition?: 'after-price' | 'end';
+  leadPosition?: 'after-price' | 'after-faq' | 'end';
   heroCta?: { primary: string; secondary: string };
   /** Факти в темній картці героя: [підпис, значення]. */
   facts: [string, string][];

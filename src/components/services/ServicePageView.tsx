@@ -381,6 +381,7 @@ export default function ServicePageView({
   const showLabels = page.sectionLabels !== false;
   const stepsAccent = page.stepsAccent === true;
   const leadAfterPrice = page.leadPosition === 'after-price';
+  const leadAfterFaq = page.leadPosition === 'after-faq';
   /** Градієнт у кольорах платформи — той самий, що на картках каталогу. */
   const platformBg = g?.colors ? platformGradient(g.colors) : undefined;
 
@@ -910,6 +911,8 @@ export default function ServicePageView({
         </div>
       </section>
 
+      {leadAfterFaq ? <React.Fragment key="lead">{lead}</React.Fragment> : null}
+
       {/* Пов'язані послуги */}
       <section className="bg-white">
         <div className="shell py-14 md:py-24">
@@ -946,7 +949,7 @@ export default function ServicePageView({
         </div>
       </section>
       {/* Форма приходить із серверного компонента: в обгортці, щоб React не вимагав для неї key */}
-      {leadAfterPrice ? null : <React.Fragment key="lead">{lead}</React.Fragment>}
+      {leadAfterPrice || leadAfterFaq ? null : <React.Fragment key="lead">{lead}</React.Fragment>}
     </>
   );
 }
