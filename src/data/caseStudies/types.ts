@@ -122,6 +122,8 @@ export type CaseStudy = {
     pinsCaption?: string;
     pinsNote?: string;
   };
+  /** Як виглядає результат: широкі мокапи сайту (ноутбук/телефон) з підписами — окрема світла секція. */
+  showcase?: { title: string; text?: string; items: { src: string; alt: string; caption: string; ratio?: string }[] };
   /** Типи кампаній — окрема світла секція. */
   campaigns?: { title: string; items: [string, string][] };
   results: {

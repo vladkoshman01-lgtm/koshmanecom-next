@@ -567,6 +567,32 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
         </div>
       </section>
 
+      {/* Мокапи сайту клієнта — світла секція одразу після рішення */}
+      {study.showcase ? (
+        <section className="bg-[#F4F4F4]">
+          <div className="shell py-16 md:py-28">
+            <h2 className="fs-44 mob-26 m-0 max-w-[44rem] font-bold text-[#222222]">{study.showcase.title}</h2>
+            {study.showcase.text ? (
+              <p className="m-0 mt-5 max-w-[46rem] text-[0.9375rem] leading-[1.7] text-[#555555] md:text-[1.0625rem]">{study.showcase.text}</p>
+            ) : null}
+            <div className="mt-10 grid gap-x-8 gap-y-10 md:mt-14 md:grid-cols-2 md:gap-y-14">
+              {study.showcase.items.map((item) => (
+                <figure key={item.src} className="m-0">
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    loading="lazy"
+                    className="block h-auto w-full"
+                    style={{ aspectRatio: item.ratio ?? '1600/952' }}
+                  />
+                  <figcaption className="mt-3 text-[0.9375rem] leading-[1.6] text-[#444444] md:text-base">{item.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* Типи кампаній — окрема світла секція, щоб темний блок не був суцільним */}
       {study.campaigns ? (
         <section className="bg-[#F4F4F4]">
