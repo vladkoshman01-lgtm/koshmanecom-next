@@ -1,5 +1,6 @@
 import type { ServicePage } from './types';
 import pinterestAds from './pinterestAds.sk';
+import reklamaChatgpt from './reklamaChatgpt.sk';
 
 /**
  * Slovenské texty stránok jednotlivých služieb.
@@ -688,6 +689,7 @@ const googleAds: ServicePage = {
   relatedTitle: 'Súvisiace služby',
   related: [
     ['Reklama', 'Meta, TikTok, Pinterest a YouTube', 'Reklama v ďalších kanáloch: spustenie kampaní, kreatívy a optimalizácia pre váš produkt.', '/services#ads'],
+    ['Reklama', 'Reklama v ChatGPT', 'Nový kanál: vaše produkty pod odpoveďou ChatGPT, keď si zákazník vyberá.', '/services/reklama-chatgpt'],
     ['Vývoj na Shopify', 'E-shop na Shopify', 'Technický základ pre reklamu: katalóg, rýchlosť, platby a doprava.', '/services/shopify'],
     ['Blog', 'Opustené košíky a stratená návštevnosť', 'Kde e-shop stráca návštevníkov, za ktorých už zaplatil, a čo opraviť ako prvé.', '/blog/opustene-kosiky-stratena-reklamna-navstevnost'],
     ['O nás', 'Ako pracujeme', 'Tím, prístup a prehľadný proces pri e-commerce projektoch.', '/about'],
@@ -1156,6 +1158,7 @@ export const skServicePages: Record<string, ServicePage> = {
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
   [pinterestAds.slug]: pinterestAds,
+  [reklamaChatgpt.slug]: reklamaChatgpt,
 };
 
 export default skServicePages;

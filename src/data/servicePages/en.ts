@@ -1,5 +1,6 @@
 import type { ServicePage } from './types';
 import pinterestAds from './pinterestAds.en';
+import reklamaChatgpt from './reklamaChatgpt.en';
 
 /**
  * English copy for single-service pages.
@@ -683,6 +684,7 @@ const googleAds: ServicePage = {
   relatedTitle: 'Related services',
   related: [
     ['Advertising', 'Meta, TikTok, Pinterest and YouTube', 'Paid social and video: campaign launch, creatives and optimization for your product.', '/services#ads'],
+    ['Advertising', 'ChatGPT Ads', 'A new channel: your products below the ChatGPT answer while shoppers are choosing.', '/services/reklama-chatgpt'],
     ['Shopify development', 'Shopify store', 'The technical base for paid traffic: catalogue, speed, payments and delivery.', '/services/shopify'],
     ['Blog', 'Abandoned carts and lost paid traffic', 'Where stores lose visitors they already paid for — and what to fix first.', '/blog/abandoned-carts-lost-paid-traffic'],
     ['About us', 'How we work', 'The team, our approach and a transparent process for e-commerce projects.', '/about'],
@@ -1149,6 +1151,7 @@ export const enServicePages: Record<string, ServicePage> = {
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
   [pinterestAds.slug]: pinterestAds,
+  [reklamaChatgpt.slug]: reklamaChatgpt,
 };
 
 export default enServicePages;

@@ -41,6 +41,7 @@ export const SERVICE_PAGE_BY_ITEM: Record<string, string> = {
   'marketplaces|Etsy магазин': 'etsy',
   'ads|Pinterest Ads': 'pinterest-ads',
   'pinterest|Pinterest Ads': 'pinterest-ads',
+  'ads|GPT Ads': 'reklama-chatgpt',
 };
 
 /** Мови, якими сторінка послуги існує (українська — завжди). Для hreflang. */

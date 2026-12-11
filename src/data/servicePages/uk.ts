@@ -1,5 +1,6 @@
 import type { ServicePage } from './types';
 import pinterestAds from './pinterestAds.uk';
+import reklamaChatgpt from './reklamaChatgpt.uk';
 
 /**
  * Українські тексти сторінок окремих послуг — еталон для EN і SK.
@@ -732,6 +733,12 @@ const googleAds: ServicePage = {
       'Meta, TikTok, Pinterest і YouTube',
       'Реклама в інших каналах: запуск кампаній, креативи та оптимізація під ваш продукт.',
       '/services#ads',
+    ],
+    [
+      'Реклама',
+      'Реклама в ChatGPT',
+      'Новий канал: ваші товари під відповіддю ChatGPT, коли покупець обирає.',
+      '/services/reklama-chatgpt',
     ],
     [
       'Розробка Shopify',
@@ -1470,6 +1477,7 @@ export const ukServicePages: Record<string, ServicePage> = {
   [googleAds.slug]: googleAds,
   [etsy.slug]: etsy,
   [pinterestAds.slug]: pinterestAds,
+  [reklamaChatgpt.slug]: reklamaChatgpt,
 };
 
 export default ukServicePages;
