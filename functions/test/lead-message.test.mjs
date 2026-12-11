@@ -1,5 +1,5 @@
 /**
- * Текст заявки в Telegram: джерело, форма, послуга, попередження.
+ * Текст заявки в Telegram: джерело, форма, послуга.
  * Запуск: cd functions && npm run build && node test/lead-message.test.mjs
  */
 import assert from 'node:assert/strict';
@@ -40,13 +40,12 @@ assert.match(text, /Послуга: Реклама — Pinterest Ads/);
 assert.match(text, /Кнопка: «Обговорити проєкт» \(блок Pinterest Ads для e-shopov\)/);
 assert.match(text, /Сторінка: koshmanecom\.com\/sk\/sluzby\/pinterest-ads · словацька версія/);
 assert.match(text, /Перший візит 08\.12\.2026: Google, звичайний пошук/);
-assert.doesNotMatch(text, /⚠️/);
 console.log(text, '\n');
 
-// Старий формат (вкладка, відкрита до оновлення) і номер +7
+// Старий формат (вкладка, відкрита до оновлення); номер +7 без жодних позначок
 const old = parseLead({ name: 'Юрій', phone: '+79109437893', siteOrNiche: 'пишіть у WhatsApp', page: '/' });
 const oldText = formatLeadMessage(old.lead);
 assert.match(oldText, /Задача: пишіть у WhatsApp/);
-assert.match(oldText, /⚠️ Номер \+7/);
+assert.doesNotMatch(oldText, /⚠️|спам/);
 console.log(oldText);
 console.log('\nOK');

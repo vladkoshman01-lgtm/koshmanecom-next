@@ -1,5 +1,6 @@
 /**
  * Звідки заявка: розбір даних з форми і текст повідомлення в Telegram.
+ * Країну номера спамом не вважаємо: агенція працює з клієнтами з різних країн.
  *
  * Лише чиста логіка без мережі — щоб можна було перевірити тестом
  * (functions/test/lead-message.test.mjs).
@@ -144,16 +145,6 @@ function shortDate(iso: string): string {
   return d.toLocaleDateString('uk-UA', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Bratislava' });
 }
 
-/** Попередження, які варто бачити до того, як відповідати. */
-export function leadWarnings(contact: string): string[] {
-  const out: string[] = [];
-  const compact = contact.replace(/[\s\-()]/g, '');
-  if (/^\+?7\d{10}$/.test(compact) || /^8(9\d{9})$/.test(compact)) {
-    out.push('⚠️ Номер +7 (Росія або Казахстан) — схоже на спам, перевірте перед відповіддю');
-  }
-  return out;
-}
-
 export type MessageLead = {
   name: string;
   contact: string;
@@ -193,7 +184,5 @@ export function formatLeadMessage(lead: MessageLead): string {
     }
   }
 
-  const warnings = leadWarnings(lead.contact);
-  if (warnings.length) lines.push('', ...warnings.map(e));
   return lines.join('\n');
 }
