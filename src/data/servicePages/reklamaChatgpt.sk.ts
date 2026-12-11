@@ -15,7 +15,7 @@ import type { ServicePage } from './types';
  *   https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads ;
  * товарні кампанії з фіду https://help.openai.com/en/articles/20001268-creating-campaigns-from-product-feeds-in-ads-manager ;
  * бета, бенчмарків нема https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers .
- * Náš skúsenosť: ChatGPT Ads pre výrobcu svadobných šiat (Anna Sposa) po Pinterest Ads — bez čísel, zatiaľ nie sú.
+ * Klientov na stránkach služieb nemenujeme (rozhodnutie Vlada 11.12.2026). Makety reklám — ilustrácie s vymyslenými značkami.
  */
 const reklamaChatgpt: ServicePage = {
   slug: 'reklama-chatgpt',
@@ -26,9 +26,7 @@ const reklamaChatgpt: ServicePage = {
   metaDescription:
     'Reklama v ChatGPT pre e-shopy na Slovensku, v Česku a EÚ: účet v OpenAI Ads Manager, pixel, produktový feed, reklamy a správa kampaní.',
   h1: 'ChatGPT Ads: reklama v ChatGPT pre e-shopy a značky',
-  lead: 'Nastavíme a vedieme reklamu v ChatGPT tak, aby sa váš produkt objavil práve vtedy, keď človek prosí ChatGPT o radu s výberom: akú pohovku do malej obývačky, čo kúpiť kolegovi k narodeninám, kde objednať šaty na ples.',
-  leadExtra:
-    'Je to nový kanál a vo väčšine segmentov tam konkurencia ešte takmer nie je. Pracujeme s e-shopmi a značkami na Slovensku, v Česku a v ďalších krajinách EÚ: nastavíme meranie, pripojíme produktový katalóg a výsledok počítame v objednávkach a dopytoch, nie v klikoch.',
+  lead: 'Nastavíme a vedieme ChatGPT Ads pre e-shopy a značky: váš produkt sa objaví práve vtedy, keď človek prosí ChatGPT o radu s výberom. Výsledok počítame v objednávkach, nie v klikoch.',
   sectionLabels: false,
   stepsAccent: true,
   stepsCta: 'Prebrať reklamu v ChatGPT',
@@ -49,19 +47,17 @@ const reklamaChatgpt: ServicePage = {
     'ChatGPT Ads je reklama od OpenAI, ktorá sa zobrazuje pod odpoveďou ChatGPT, keď sa rozhovor týka vášho produktu alebo služby.',
     'ChatGPT každý týždeň používa 1,2 miliardy ľudí. Na Slovensku a v Česku je reklama dostupná od augusta 2026 a slovenská firma si účet v Ads Manageri založí sama.',
     'Najlepšie funguje pre e-shopy s katalógom a pre produkty, ktoré si ľudia dlho vyberajú a porovnávajú. Kampane z produktového feedu OpenAI označuje za jedny z najsilnejších vo svojom programe.',
-    'ChatGPT Ads už vedieme pre výrobcu svadobných šiat, s ktorým sme predtým dosiahli 17 000 návštev mesačne z Pinterest Ads.',
+    'S reklamou v ChatGPT už máme úspešné projekty a všetky výsledky vidíte v prehľadnom reportingovom dashboarde spolu s ostatnou reklamou.',
   ],
   forTitle: 'Pre koho je reklama v ChatGPT',
   forWhom: [
     ['E-shopom s katalógom', 'Pripojíme produktový feed a ChatGPT ukáže vaše produkty s fotkou a cenou, keď si človek vyberá niečo podobné.'],
-    ['Produktom, ktoré sa dlho vyberajú', 'Nábytok, elektronika, kozmetika, svadobné šaty, darčeky. Tam, kde človek porovnáva a dopĺňa otázky, sa výber deje práve v ChatGPT.'],
+    ['Produktom, ktoré sa dlho vyberajú', 'Nábytok, elektronika, kozmetika, oblečenie, darčeky. Tam, kde človek porovnáva a dopĺňa otázky, sa výber deje práve v ChatGPT.'],
     ['Firmám, ktoré už inzerujú v Google a Meta', 'ChatGPT neberie rozpočet existujúcim kampaniam, ale pridáva nový kanál, kde môžete byť vo svojom segmente prví.'],
     ['B2B a službám s dopytmi', 'Keď sa zákazník najprv pýta ChatGPT, koho si vybrať, reklama ho privedie na formulár alebo stránku „Kde kúpiť“.'],
     ['Značkám, ktoré idú do zahraničia', 'Okrem Slovenska a Česka je reklama dostupná v ďalších krajinách EÚ, takže kampane vieme viesť v jazyku každého trhu.'],
     ['E-shopom, ktoré už začali samy', 'Skontrolujeme nastavenie, pixel a feed a ukážeme, čo zmeniť, aby reklama začala predávať.'],
   ],
-  forWhomNote:
-    'ChatGPT Ads je zatiaľ v beta verzii a OpenAI ešte nezverejňuje odvetvové benchmarky. Je to kanál na test s vlastným rozpočtom, nie náhrada Google Ads. Ak sa na webe nedá merať objednávka alebo dopyt, najprv nastavíme meranie.',
   includedTitle: 'Čo zahŕňa nastavenie reklamy v ChatGPT',
   includedIntro:
     'Spustenie v ChatGPT nie je „napísať reklamu a nastaviť rozpočet“. Systém vyberá zobrazenie podľa obsahu rozhovoru, preto mu treba jasne povedať, komu a kedy váš produkt ukázať, a správne merať výsledok.',
@@ -106,7 +102,7 @@ const reklamaChatgpt: ServicePage = {
   expert: {
     name: 'Vlad Koshman',
     role: 'Zakladateľ Koshman Ecom',
-    bio: 'Vedie ChatGPT Ads a Pinterest Ads pre výrobcu svadobných šiat, ktorý predáva cez salóny v desiatkach krajín. Vysvetľuje, ako má nový kanál fungovať spolu s webom, meraním a ostatnou reklamou, a výsledok počíta v predajoch, nie v klikoch.',
+    bio: 'Vedie ChatGPT Ads, Pinterest Ads a Google Ads pre e-shopy a B2B značky. Vysvetľuje, ako má nový kanál fungovať spolu s webom, meraním a ostatnou reklamou, a výsledok počíta v predajoch, nie v klikoch.',
     image: '/team/Vlad.png',
   },
   faqTitle: 'Časté otázky o reklame v ChatGPT',
@@ -137,12 +133,12 @@ const reklamaChatgpt: ServicePage = {
     ],
     [
       'Kedy uvidím výsledky a garantujete ich?',
-      'Prvé zobrazenia a kliky vidno už v prvých dňoch, závery robíme po niekoľkých týždňoch, keď je dosť dát. Výsledok garantovať nevieme: platforma je v beta verzii a výsledok ovplyvňuje produkt, cena aj web. Garantujeme prehľadné meranie, dashboard a pravidelné reporty.',
+      'Prvé zobrazenia a kliky vidno už v prvých dňoch, závery robíme po niekoľkých týždňoch, keď je dosť dát. Výsledok garantovať nevieme: ovplyvňuje ho produkt, cena, web aj konkurencia. Garantujeme prehľadné meranie, dashboard a pravidelné reporty.',
     ],
   ],
   relatedTitle: 'Výsledky a súvisiace služby',
   related: [
-    ['Prípadová štúdia', '17 000 návštev mesačne z Pinterest Ads', 'Výrobca svadobných šiat, pre ktorého sme po Pinterest spustili aj reklamu v ChatGPT.', '/cases/pinterest-ads-wedding-dresses'],
+    ['Prípadová štúdia', 'ROAS 4,1x a 1 050 objednávok', 'E-shop s dekoráciami v Nemecku a Poľsku: ako sme nový reklamný kanál dostali do zisku.', '/cases/pinterest-ads-home-decor'],
     ['Reklama', 'Google Ads', 'Vyhľadávacia a nákupná reklama, ktorá dobre funguje spolu s ChatGPT.', '/services/google-ads'],
     ['Reklama', 'Pinterest Ads', 'Ďalší kanál, kde ľudia plánujú nákupy a hľadajú inšpiráciu.', '/services/pinterest-ads'],
     ['Vývoj na Shopify', 'E-shop na Shopify', 'Shopify sa do OpenAI Ads Manager pripája priamo: katalóg aj konverzie.', '/services/shopify'],
@@ -166,10 +162,63 @@ const reklamaChatgpt: ServicePage = {
       ],
     },
     {
+      id: 'ad-examples',
+      tone: 'grey',
+      placement: 'after-tldr',
+      title: 'Ako vyzerá reklama v ChatGPT',
+      intro: 'Reklama sa objaví pod odpoveďou, keď sa človek pýta na to, čo predávate. Tu sú tri hlavné formáty.',
+      adExamples: [
+        {
+          format: 'Reklama s obrázkom',
+          caption: 'Štvorcový obrázok vedľa nadpisu a krátkeho popisu. Nadpis do 50 znakov, popis do 100.',
+          prompt: 'Poraď mi pohovku do malej obývačky, do 800 €',
+          answer: 'Do malej izby sa oplatí pozrieť dvojmiestne pohovky s hĺbkou do 90 cm, na nožičkách a vo svetlej látke — priestor tak pôsobí väčší.',
+          adLabel: 'Sponzorované',
+          brand: 'Sofaro',
+          domain: 'sofaro.sk',
+          headline: 'Kompaktné pohovky do malých izieb',
+          text: 'Doprava po celom Slovensku a 30 dní na vrátenie',
+          cta: 'Zistiť viac',
+          kind: 'compact',
+          colors: ['#E9D8C4', '#B58B67'],
+        },
+        {
+          format: 'Karusel',
+          caption: '4 až 6 štvorcových obrázkov, ktoré sa dajú listovať. Všetky vedú na jednu stránku vášho e-shopu.',
+          prompt: 'Aké tenisky si vybrať na beh po asfalte?',
+          answer: 'Na asfalt hľadajte model s dobrým tlmením päty a ľahkým priedušným zvrškom. Ak začínate, vyberte neutrálnu obuv.',
+          adLabel: 'Sponzorované',
+          brand: 'Trailo',
+          domain: 'trailo.sk',
+          headline: 'Bežecké tenisky do mesta',
+          text: 'Veľkosť poradíme online, výmena zadarmo',
+          cta: 'Zistiť viac',
+          kind: 'carousel',
+          colors: ['#FFB199', '#FF5B2B'],
+        },
+        {
+          format: 'Produkty z feedu',
+          caption: 'Produktové karty z vášho katalógu: fotka, názov, cena. ChatGPT sám vyberie produkty, ktoré sa do rozhovoru hodia.',
+          prompt: 'Čo darovať mame, ktorá rada záhradkári?',
+          answer: 'Dobre poslúži niečo praktické do záhrady: kvalitné náradie, mini skleník na priesady alebo sada semien vzácnych odrôd.',
+          adLabel: 'Sponzorované',
+          brand: 'Verde',
+          domain: 'verde.sk',
+          headline: '',
+          text: '',
+          cta: 'Pozrieť produkty',
+          kind: 'product',
+          products: [['Sada záhradného náradia', '34,90 €'], ['Mini skleník na priesady', '24,90 €']],
+          colors: ['#CFE8C9', '#5E9C57'],
+        },
+      ],
+      note: 'Sú to ilustrácie formátu: značky sú vymyslené a vzhľad v ChatGPT sa môže mierne líšiť.',
+    },
+    {
       id: 'management',
       marker: 'check',
       outroTitle: 'Reportingový dashboard pre klienta',
-      outro: 'Dostanete prístup k dashboardu, kde kedykoľvek vidíte, ako funguje reklama v ChatGPT: výdavky, zobrazenia, kliky, objednávky či dopyty, tržby a cenu výsledku. Všetko zrozumiteľne, bez zložitých reklamných účtov: hneď vidno, čo prináša predaje a čo nie.',
+      outro: 'Máme vlastný reportingový dashboard, kde je reklama v ChatGPT vedľa vašich ostatných reklamných kanálov. Kedykoľvek vidíte výdavky, zobrazenia, kliky, objednávky či dopyty, tržby a cenu výsledku. Všetko zrozumiteľne, bez zložitých reklamných účtov: hneď vidno, čo prináša predaje a čo nie.',
       placement: 'after-included',
       title: 'Čo zahŕňa správa reklamy v ChatGPT',
       intro:
@@ -205,15 +254,15 @@ const reklamaChatgpt: ServicePage = {
       marker: 'numbered',
       tone: 'dark',
       placement: 'after-included',
-      title: 'Ako pristupujeme k reklame v ChatGPT',
-      intro: 'Kanál je nový, preto doň prenášame to, čo už funguje v našich kampaniach na Pintereste a v Google.',
+      title: 'Ako správne spustiť reklamu v ChatGPT',
+      intro: 'Štyri pravidlá, ktorými sa oplatí začať každú kampaň v tomto kanáli.',
       variant: 'list',
       items: [
-        ['Najprv meranie, potom rozpočet', 'Bez pixelu alebo Conversions API nevidno, čo predáva. Preto začíname analytikou, nie reklamami.'],
-        ['Vysoké CTR neznamená predaje', 'V našich kampaniach najklikateľnejšie reklamy často priviedli najmenej zákazníkov. Reklamu hodnotíme podľa konverzií.'],
-        ['Samostatný testovací rozpočet', 'Neberieme peniaze kampaniam, ktoré sa už vracajú. ChatGPT dostane vlastný rozpočet a o škálovaní rozhodujeme podľa dát.'],
+        ['Najprv meranie, potom rozpočet', 'Bez OpenAI Pixel alebo Conversions API nevidno, ktoré reklamy prinášajú objednávky. Preto ide analytika ako prvá.'],
+        ['Produktový feed, ak máte katalóg', 'OpenAI označuje kampane z produktového feedu za jedny z najsilnejších vo svojom programe, preto nimi e-shop s katalógom začína.'],
+        ['Viac skupín s rôznymi témami', 'Samostatná skupina reklám pre každú tému či výhodu ukáže, čo zákazníkov naozaj zaujíma. Tak to odporúča aj samotná OpenAI.'],
+        ['Čas na dáta a vlastný rozpočet', 'Kampaň potrebuje čas, aby nazbierala štatistiku. Testujte s vlastným rozpočtom a neberte peniaze kampaniam, ktoré sa už vracajú.'],
       ],
-      note: 'Ako s týmto klientom pracujeme na Pintereste — v [prípadovej štúdii so svadobnými šatami](/cases/pinterest-ads-wedding-dresses).',
     },
   ],
   schema: {

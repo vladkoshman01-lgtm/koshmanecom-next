@@ -13,7 +13,7 @@ import type { ServicePage } from './types';
  * objectives Views / Clicks / Conversions; new accounts may start home-country only https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads ;
  * product feed campaigns https://help.openai.com/en/articles/20001268-creating-campaigns-from-product-feeds-in-ads-manager ;
  * beta, no benchmarks https://help.openai.com/en/articles/20001220-chatgpt-ads-faq-for-advertisers .
- * Our experience: ChatGPT Ads for a wedding dress maker (Anna Sposa) after Pinterest Ads — no numbers yet.
+ * We don't name clients on service pages (Vlad's decision 11.12.2026). Ad mockups are illustrations with made-up brands.
  */
 const reklamaChatgpt: ServicePage = {
   slug: 'reklama-chatgpt',
@@ -24,9 +24,7 @@ const reklamaChatgpt: ServicePage = {
   metaDescription:
     'ChatGPT Ads (OpenAI Ads) setup and management for online stores in the US, UK and EU: Ads Manager, OpenAI Pixel, product feed, ads and optimization.',
   h1: 'ChatGPT Ads agency for e-commerce brands',
-  lead: 'We set up and run ChatGPT Ads so your product shows up right when someone asks ChatGPT to help them choose: which sofa fits a small living room, what to get a coworker for their birthday, where to order a prom dress.',
-  leadExtra:
-    'It’s a new channel, and in most niches few of your competitors are there yet. We work with online stores and brands selling in the US, the UK and Europe: we set up tracking, connect your product catalog and measure results in sales and leads, not clicks.',
+  lead: 'We set up and run ChatGPT Ads for online stores and brands, so your product shows up right when someone asks ChatGPT to help them choose. We measure results in sales, not clicks.',
   sectionLabels: false,
   stepsAccent: true,
   stepsCta: 'Discuss ChatGPT Ads',
@@ -47,19 +45,17 @@ const reklamaChatgpt: ServicePage = {
     'ChatGPT Ads are ads from OpenAI that appear below a ChatGPT answer when the conversation is about what you sell.',
     '1.2 billion people use ChatGPT every week. Ads started with a US pilot in February 2026 and are now available in 89 countries, including the UK, Canada, Australia and most of the EU.',
     'They work best for stores with a catalog and for products people research and compare before buying. OpenAI says product feed ads have been among the strongest performers in its program.',
-    'We already run ChatGPT Ads for a wedding dress maker we previously grew to 17,000 monthly visits with Pinterest Ads.',
+    'We already have successful ChatGPT Ads projects, and you see every result in a clear reporting dashboard alongside your other ads.',
   ],
   forTitle: 'Who ChatGPT Ads are for',
   forWhom: [
     ['Online stores with a catalog', 'We connect your product feed, and ChatGPT can show your products with image and price when someone is choosing something similar.'],
-    ['Considered purchases', 'Furniture, electronics, beauty, bridal, gifts. Where people compare and ask follow-up questions, ChatGPT is where the decision gets made.'],
+    ['Considered purchases', 'Furniture, electronics, beauty, fashion, gifts. Where people compare and ask follow-up questions, ChatGPT is where the decision gets made.'],
     ['Brands already on Google and Meta', 'ChatGPT doesn’t take budget from what already works. It adds a new channel where you can be first in your niche.'],
     ['B2B and lead-based businesses', 'When buyers ask ChatGPT who to choose, the ad takes them to your lead form or store locator.'],
     ['Brands expanding abroad', 'Ads are available in 89 countries, and we run campaigns in the language of each market.'],
     ['Stores that launched on their own', 'We’ll review your setup, pixel and feed and show you what to change so the ads start selling.'],
   ],
-  forWhomNote:
-    'ChatGPT Ads is still in beta, and OpenAI doesn’t publish industry benchmarks yet. Treat it as a test channel with its own budget, not a replacement for Google Ads. If your site can’t track a purchase or lead yet, we’ll fix tracking first.',
   includedTitle: 'What ChatGPT Ads setup includes',
   includedIntro:
     'Launching on ChatGPT isn’t “write an ad and set a budget.” The ad system matches ads to the meaning of the conversation, so you need to tell it clearly who your product is for and when it helps, and measure results properly.',
@@ -104,7 +100,7 @@ const reklamaChatgpt: ServicePage = {
   expert: {
     name: 'Vlad Koshman',
     role: 'Founder, Koshman Ecom',
-    bio: 'Runs ChatGPT Ads and Pinterest Ads for a wedding dress maker that sells through bridal salons in dozens of countries. Explains how a new channel should work together with your store, tracking and other ads, and measures results in sales, not clicks.',
+    bio: 'Runs ChatGPT Ads, Pinterest Ads and Google Ads for e-commerce and B2B brands. Explains how a new channel should work together with your store, tracking and other ads, and measures results in sales, not clicks.',
     image: '/team/Vlad.png',
   },
   faqTitle: 'ChatGPT Ads FAQ',
@@ -135,12 +131,12 @@ const reklamaChatgpt: ServicePage = {
     ],
     [
       'When will I see results, and do you guarantee them?',
-      'Impressions and clicks show up in the first days, and we draw conclusions after a few weeks, once there’s enough data. We can’t guarantee results: the platform is in beta, and your product, price and site all matter. We guarantee transparent tracking, a dashboard and regular reports.',
+      'Impressions and clicks show up in the first days, and we draw conclusions after a few weeks, once there’s enough data. We can’t guarantee results: your product, price, site and competition all matter. We guarantee transparent tracking, a dashboard and regular reports.',
     ],
   ],
   relatedTitle: 'Results and related services',
   related: [
-    ['Case study', '17,000 monthly visits from Pinterest Ads', 'The wedding dress maker we took to ChatGPT Ads after Pinterest.', '/cases/pinterest-ads-wedding-dresses'],
+    ['Case study', '4.1x ROAS and 1,050 orders', 'A home decor store in Germany and Poland: how we made a new ad channel profitable.', '/cases/pinterest-ads-home-decor'],
     ['Advertising', 'Google Ads', 'Search and Shopping ads that work well alongside ChatGPT.', '/services/google-ads'],
     ['Advertising', 'Pinterest Ads', 'Another channel where people plan purchases and look for ideas.', '/services/pinterest-ads'],
     ['Shopify development', 'Shopify store', 'Shopify connects to OpenAI Ads Manager directly: catalog and conversions.', '/services/shopify'],
@@ -164,10 +160,63 @@ const reklamaChatgpt: ServicePage = {
       ],
     },
     {
+      id: 'ad-examples',
+      tone: 'grey',
+      placement: 'after-tldr',
+      title: 'What ChatGPT ads look like',
+      intro: 'Your ad appears below the answer when someone asks about what you sell. Here are the three main formats.',
+      adExamples: [
+        {
+          format: 'Image ad',
+          caption: 'A square image next to the headline and a short description. Headlines up to 50 characters, descriptions up to 100.',
+          prompt: 'Recommend a sofa for a small living room, under $1,000',
+          answer: 'For a small room, look at two-seaters under 35 inches deep, on legs and in a light fabric — it makes the space feel bigger.',
+          adLabel: 'Sponsored',
+          brand: 'Sofaro',
+          domain: 'sofaro.com',
+          headline: 'Compact sofas for small rooms',
+          text: 'Free shipping and 30-day returns',
+          cta: 'Learn more',
+          kind: 'compact',
+          colors: ['#E9D8C4', '#B58B67'],
+        },
+        {
+          format: 'Carousel',
+          caption: '4 to 6 square images people can swipe through. All of them open the same page on your site.',
+          prompt: 'Which running shoes should I get for road running?',
+          answer: 'For pavement, look for good heel cushioning and a light, breathable upper. If you’re just starting out, pick a neutral shoe.',
+          adLabel: 'Sponsored',
+          brand: 'Trailo',
+          domain: 'trailo.com',
+          headline: 'Running shoes for city miles',
+          text: 'Find your size online, free exchanges',
+          cta: 'Learn more',
+          kind: 'carousel',
+          colors: ['#FFB199', '#FF5B2B'],
+        },
+        {
+          format: 'Product feed',
+          caption: 'Product cards from your catalog: image, name, price. ChatGPT picks the products that fit the conversation.',
+          prompt: 'What should I get my mom who loves gardening?',
+          answer: 'Something practical for the garden works well: quality tools, a mini greenhouse for seedlings, or a set of rare heirloom seeds.',
+          adLabel: 'Sponsored',
+          brand: 'Verde',
+          domain: 'verde.com',
+          headline: '',
+          text: '',
+          cta: 'See products',
+          kind: 'product',
+          products: [['Garden tool set', '$39.90'], ['Seedling mini greenhouse', '$29.90']],
+          colors: ['#CFE8C9', '#5E9C57'],
+        },
+      ],
+      note: 'These are format illustrations: the brands are made up, and the look in ChatGPT may differ slightly.',
+    },
+    {
       id: 'management',
       marker: 'check',
       outroTitle: 'Client reporting dashboard',
-      outro: 'You get access to a dashboard where you can see at any moment how your ChatGPT Ads are doing: spend, impressions, clicks, orders or leads, revenue and cost per result. All in plain language, without complex ad accounts: you see right away what drives sales and what doesn’t.',
+      outro: 'We have our own reporting dashboard where ChatGPT Ads sit next to your other ad channels. At any moment you see spend, impressions, clicks, orders or leads, revenue and cost per result. All in plain language, without complex ad accounts: you see right away what drives sales and what doesn’t.',
       placement: 'after-included',
       title: 'What ChatGPT Ads management includes',
       intro:
@@ -203,15 +252,15 @@ const reklamaChatgpt: ServicePage = {
       marker: 'numbered',
       tone: 'dark',
       placement: 'after-included',
-      title: 'How we approach ChatGPT Ads',
-      intro: 'The channel is new, so we bring in what already works in our Pinterest and Google campaigns.',
+      title: 'How to launch ChatGPT Ads the right way',
+      intro: 'Four rules worth starting any campaign in this channel with.',
       variant: 'list',
       items: [
-        ['Tracking first, budget second', 'Without the pixel or Conversions API you can’t see what sells. So we start with analytics, not ads.'],
-        ['High CTR doesn’t mean sales', 'In our campaigns, the most-clicked ads often brought the fewest buyers. We judge ads by conversions.'],
-        ['A separate test budget', 'We don’t take money from campaigns that already pay off. ChatGPT gets its own budget, and we scale based on data.'],
+        ['Tracking first, budget second', 'Without the OpenAI Pixel or Conversions API you can’t see which ads bring purchases. So analytics comes first.'],
+        ['Product feed if you have a catalog', 'OpenAI says product feed campaigns are among the strongest in its program, so a store with a catalog should start there.'],
+        ['Several ad groups with different themes', 'A separate ad group for each theme or benefit shows what actually resonates with shoppers. OpenAI recommends the same.'],
+        ['Time for data and a separate budget', 'Campaigns need time to collect statistics. Test with a separate budget and don’t take money from campaigns that already pay off.'],
       ],
-      note: 'How we work with this client on Pinterest: see the [wedding dress case study](/cases/pinterest-ads-wedding-dresses).',
     },
   ],
   schema: {

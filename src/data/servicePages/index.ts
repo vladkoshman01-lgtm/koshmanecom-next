@@ -5,7 +5,7 @@ import { ukServicePages } from './uk';
 import { enServicePages } from './en';
 import { skServicePages } from './sk';
 
-export type { ServicePage, ServicePageExtraSection } from './types';
+export type { ServicePage, ServicePageExtraSection, ServicePageAdExample } from './types';
 
 const PAGES: Record<Locale, Record<string, ServicePage>> = {
   uk: ukServicePages,

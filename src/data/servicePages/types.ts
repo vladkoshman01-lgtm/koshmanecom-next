@@ -86,6 +86,36 @@ export type ServicePageExtraSection = {
   actions?: { label: string; href?: string; service?: string }[];
   /** Де стояти секції на сторінці. */
   placement?: 'after-tldr' | 'after-included';
+  /**
+   * Приклади, як виглядає реклама: макети розмови з оголошенням під відповіддю
+   * (HTML, без картинок — текст перекладається разом зі сторінкою). Бренди вигадані.
+   */
+  adExamples?: ServicePageAdExample[];
+};
+
+/** Один макет оголошення під відповіддю AI-асистента. */
+export type ServicePageAdExample = {
+  /** Підпис над макетом: назва формату. */
+  format: string;
+  /** Пояснення формату під макетом. */
+  caption: string;
+  /** Питання людини в чаті. */
+  prompt: string;
+  /** Початок відповіді асистента (1–2 речення). */
+  answer: string;
+  /** Позначка реклами («Реклама», «Sponzorované», «Sponsored»). */
+  adLabel: string;
+  brand: string;
+  domain: string;
+  headline: string;
+  text: string;
+  cta: string;
+  /** compact — квадратне фото поруч; carousel — 4 фото; product — товарні картки з ціною. */
+  kind: 'compact' | 'carousel' | 'product';
+  /** Для product: [назва, ціна]. */
+  products?: [string, string][];
+  /** Кольори «фото» (градієнт) — замість справжніх зображень. */
+  colors: [string, string];
 };
 
 export type ServicePage = {
