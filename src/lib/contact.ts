@@ -6,6 +6,8 @@
  * і заявки мовчки губилися, бо fetch не кидає помилку на 404.
  */
 
+import { readLeadSource, type Click } from '@/lib/leadSource';
+
 const ENDPOINT =
   process.env.NEXT_PUBLIC_CONTACT_ENDPOINT ||
   'https://us-central1-koshman-ecom-landing-729-54b1a.cloudfunctions.net/contact';
@@ -31,6 +33,10 @@ export type LeadPayload = {
   comment?: string;
   /** Значення прихованого поля — береться через readHoneypot. */
   honeypot?: string;
+  /** Яка форма: «Форма заявки на сторінці», «Вікно заявки на послугу»… (українською, для менеджера). */
+  form: string;
+  /** Кнопка, яка відкрила форму (для попапу). */
+  trigger?: Click | null;
 };
 
 /** Кидає помилку, якщо заявка не дійшла — форма має показати це людині. */
@@ -42,8 +48,14 @@ export async function sendLead(payload: LeadPayload): Promise<void> {
       name: payload.name,
       phone: payload.contact,
       telegram: payload.contact,
+      // Старе поле — поки на сервері не оновлена функція
       siteOrNiche: [payload.topic, payload.comment].filter(Boolean).join(' — '),
+      topic: payload.topic ?? '',
+      comment: payload.comment ?? '',
+      form: payload.form,
+      trigger: payload.trigger ? { text: payload.trigger.text, section: payload.trigger.section } : undefined,
       page: typeof window === 'undefined' ? '' : window.location.pathname,
+      source: readLeadSource(),
       website: payload.honeypot ?? '',
       elapsedMs: PAGE_OPENED_AT ? Date.now() - PAGE_OPENED_AT : undefined,
     }),

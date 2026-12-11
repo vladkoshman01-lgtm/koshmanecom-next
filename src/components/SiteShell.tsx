@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import SiteHeader from './layout/SiteHeader';
 import SiteFooter from './layout/SiteFooter';
@@ -8,6 +8,7 @@ import CookieBanner from './layout/CookieBanner';
 import MarsRoamer from './layout/MarsRoamer';
 import ContactModalProvider from './ContactModalProvider';
 import ServiceLeadProvider from './ServiceLeadProvider';
+import { startLeadSourceTracking } from '@/lib/leadSource';
 
 function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -26,6 +27,9 @@ function SiteChrome({ children }: { children: React.ReactNode }) {
 }
 
 export default function SiteShell({ children }: { children: React.ReactNode }) {
+  // Запамʼятати, звідки прийшла людина (UTM, реклама, referrer) — піде разом із заявкою
+  useEffect(() => startLeadSourceTracking(), []);
+
   return (
     <ServiceLeadProvider>
       <ContactModalProvider>

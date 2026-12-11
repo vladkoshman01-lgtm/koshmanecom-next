@@ -5,6 +5,8 @@
  * «пропустити / відкинути» за даними, щоб це можна було перевірити тестом.
  */
 
+import { parseMeta, type LeadMeta } from './leadSource';
+
 export const LIMITS = {
   name: 100,
   contact: 100,
@@ -32,6 +34,8 @@ export type CleanLead = {
   contact: string;
   siteOrNiche: string;
   page: string;
+  /** Послуга окремо, форма, кнопка, джерело (UTM, реклама, referrer). */
+  meta: LeadMeta;
 };
 
 export type ParseResult =
@@ -81,7 +85,7 @@ export function parseLead(raw: unknown): ParseResult {
   }
   if (!looksLikeContact(contact)) return { kind: 'invalid', error: 'invalid_contact' };
 
-  return { kind: 'ok', lead: { name, contact, siteOrNiche, page } };
+  return { kind: 'ok', lead: { name, contact, siteOrNiche, page, meta: parseMeta(body) } };
 }
 
 /** Однаковий контакт у різному написанні: «+380 67-123» і «+38067123». */

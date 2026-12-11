@@ -69,6 +69,7 @@ const sk: Dictionary = {
     submit: 'Odoslať dopyt',
     sending: 'Odosielame…',
     error: 'Uveďte meno a kontakt, aby sme sa vám mohli ozvať.',
+    topicError: 'Vyberte, o čo máte záujem. Ak si nie ste istí, zvoľte „Neviem, kde začať“.',
     sendError: 'Dopyt sa nepodarilo odoslať. Skúste to znova alebo nám napíšte na hello@koshmanecom.com.',
     sentTitle: 'Dopyt sme prijali',
     sentText: 'Ďakujeme, {name}! Manažér sa vám ozve počas pracovného dňa.',
