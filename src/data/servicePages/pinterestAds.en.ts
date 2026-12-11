@@ -172,6 +172,7 @@ const pinterestAds: ServicePage = {
     ['Marketplaces', 'Etsy shop setup', 'Pinterest is one of the strongest external traffic sources for Etsy shops.', '/services/etsy'],
     ['Advertising', 'Google Ads', 'Search and Shopping for people who already know what they want. A good partner for Pinterest.', '/services/google-ads'],
     ['Tool', 'Pinterest image sizes', 'Resize pins to the right 2:3 ratio right in your browser.', '/tools/image-resizer'],
+    ['Advertising', 'ChatGPT Ads', 'The next channel after Pinterest: your products below the ChatGPT answer while people choose.', '/services/reklama-chatgpt'],
   ],
   leadTitle: 'Let’s talk about Pinterest Ads for your brand',
   leadText: 'Tell us about your product and markets, and we’ll prepare a forecast and launch plan.',

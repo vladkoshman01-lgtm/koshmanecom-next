@@ -9,7 +9,7 @@ import { scrollToLead } from '@/lib/leadAnchor';
 import { fill, useLocale, useT } from '@/i18n/LocaleProvider';
 import ServiceCalculator from '@/components/services/ServiceCalculator';
 import { platformGradient } from '@/data/services';
-import { SERVICE_PAGE_GRAPHICS, type ServicePage, type ServicePageExtraSection } from '@/data/servicePages';
+import { SERVICE_PAGE_GRAPHICS, type ServicePage, type ServicePageExtraSection, type ServicePageAdExample } from '@/data/servicePages';
 
 /**
  * Сторінка окремої послуги за прототипом ServicePage.dc.html:
@@ -80,6 +80,64 @@ const TONES: Record<
 /** Маркери пунктів: галочка — що робимо, хрестик — типова проблема, крапка — нейтральний пункт. */
 const CHECK = 'M5 12l5 5 9-10';
 const CROSS = 'M7 7l10 10M17 7L7 17';
+
+/** Макет розмови з оголошенням під відповіддю — ілюстрація формату, без чужих логотипів. */
+function AdMockup({ ex }: { ex: ServicePageAdExample }) {
+  const photo = (k: number) => ({
+    background: `linear-gradient(${135 + k * 25}deg, ${ex.colors[0]}, ${ex.colors[1]})`,
+  });
+  return (
+    <div className="mt-3 flex flex-1 flex-col gap-3 rounded-xl border border-[#E4E4E4] bg-white p-4 text-[#222222] shadow-[0_10px_30px_rgba(0,0,0,0.06)] md:p-5">
+      <div className="ml-auto max-w-[85%] rounded-2xl bg-[#F0F0F0] px-4 py-2.5 text-[0.875rem] leading-[1.45]">{ex.prompt}</div>
+      <p className="m-0 text-[0.875rem] leading-[1.55] text-[#333333]">{ex.answer}</p>
+      <div className="flex flex-col gap-1.5">
+        <span className="h-2 w-[92%] rounded bg-[#EDEDED]" />
+        <span className="h-2 w-[70%] rounded bg-[#EDEDED]" />
+      </div>
+      <div className="mt-1 rounded-lg border border-[#E4E4E4] p-3">
+        <div className="flex items-center gap-2 text-[0.75rem] text-[#777777]">
+          <span className="flex h-5 w-5 flex-none items-center justify-center rounded-full text-[0.625rem] font-bold text-white" style={photo(0)}>
+            {ex.brand.charAt(0)}
+          </span>
+          <span className="font-semibold text-[#222222]">{ex.brand}</span>
+          <span className="truncate">{ex.domain}</span>
+          <span className="ml-auto flex-none rounded bg-[#F0F0F0] px-1.5 py-0.5 text-[0.6875rem]">{ex.adLabel}</span>
+        </div>
+        {ex.kind === 'compact' ? (
+          <div className="mt-3 flex gap-3">
+            <span className="block aspect-square w-[4.5rem] flex-none rounded-md" style={photo(1)} />
+            <div className="min-w-0">
+              <div className="text-[0.9375rem] font-bold leading-[1.3]">{ex.headline}</div>
+              <div className="mt-1 text-[0.8125rem] leading-[1.45] text-[#555555]">{ex.text}</div>
+            </div>
+          </div>
+        ) : ex.kind === 'carousel' ? (
+          <>
+            <div className="mt-3 grid grid-cols-4 gap-1.5">
+              {[1, 2, 3, 4].map((k) => (
+                <span key={k} className="block aspect-square rounded-md" style={photo(k)} />
+              ))}
+            </div>
+            <div className="mt-2.5 text-[0.9375rem] font-bold leading-[1.3]">{ex.headline}</div>
+            <div className="mt-1 text-[0.8125rem] leading-[1.45] text-[#555555]">{ex.text}</div>
+          </>
+        ) : (
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            {(ex.products ?? []).map(([name, price], k) => (
+              <div key={name} className="rounded-md border border-[#EDEDED] p-2">
+                <span className="block aspect-[4/3] rounded" style={photo(k + 1)} />
+                <div className="mt-1.5 text-[0.8125rem] font-semibold leading-[1.3]">{name}</div>
+                <div className="mt-0.5 text-[0.75rem] text-[#777777]">★★★★★</div>
+                <div className="mt-0.5 text-[0.8125rem] font-bold">{price}</div>
+              </div>
+            ))}
+          </div>
+        )}
+        <span className="mt-3 inline-flex rounded-full border border-[#D6D6D6] px-3 py-1 text-[0.75rem] font-semibold">{ex.cta}</span>
+      </div>
+    </div>
+  );
+}
 
 /**
  * Додаткова секція сторінки — блок, який не вкладається в базову схему
@@ -232,6 +290,27 @@ function ExtraSection({
       })}
     </p>
   ) : null;
+
+  if (section.adExamples?.length) {
+    return (
+      <section id={section.id} className={t.section}>
+        <div className="shell py-16 md:py-28">
+          <div className="max-w-[52rem]">{heading}</div>
+          <ul className="m-0 mt-10 grid list-none gap-6 p-0 md:mt-14 md:grid-cols-3">
+            {section.adExamples.map((ex) => (
+              <li key={ex.format} className="flex flex-col">
+                <div className={`text-[0.8125rem] font-bold uppercase tracking-[0.06em] text-brand-orange`}>{ex.format}</div>
+                <AdMockup ex={ex} />
+                <p className={`m-0 mt-4 text-[0.9375rem] leading-[1.6] ${t.text}`}>{ex.caption}</p>
+              </li>
+            ))}
+          </ul>
+          {note}
+          {cta}
+        </div>
+      </section>
+    );
+  }
 
   if (section.variant === 'cards') {
     return (

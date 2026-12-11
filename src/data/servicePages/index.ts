@@ -5,7 +5,7 @@ import { ukServicePages } from './uk';
 import { enServicePages } from './en';
 import { skServicePages } from './sk';
 
-export type { ServicePage, ServicePageExtraSection } from './types';
+export type { ServicePage, ServicePageExtraSection, ServicePageAdExample } from './types';
 
 const PAGES: Record<Locale, Record<string, ServicePage>> = {
   uk: ukServicePages,
@@ -41,6 +41,7 @@ export const SERVICE_PAGE_BY_ITEM: Record<string, string> = {
   'marketplaces|Etsy магазин': 'etsy',
   'ads|Pinterest Ads': 'pinterest-ads',
   'pinterest|Pinterest Ads': 'pinterest-ads',
+  'ads|GPT Ads': 'reklama-chatgpt',
 };
 
 /** Мови, якими сторінка послуги існує (українська — завжди). Для hreflang. */

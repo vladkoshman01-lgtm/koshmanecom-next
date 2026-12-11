@@ -147,7 +147,7 @@ const googleAds: ServicePageGraphics = {
   // Заявка, консультація, аудит і план, запуск або оптимізація
   steps: [PATHS.mail, PATHS.chat, PATHS.clipboard, PATHS.trend],
   // П'ята — картка статті про кошики (лише UA)
-  related: [PATHS.mega, PATHS.store, PATHS.trend, PATHS.target, PATHS.cart],
+  related: [PATHS.mega, PATHS.chat, PATHS.store, PATHS.trend, PATHS.target, PATHS.cart],
   sections: {
     // Search, Shopping, Performance Max, ремаркетинг, Display і YouTube
     'campaign-types': [PATHS.search, PATHS.tag, PATHS.zap, PATHS.repeat, PATHS.play],
@@ -211,8 +211,8 @@ const pinterestAds: ServicePageGraphics = {
   ],
   // Заявка, консультація, прогноз і план, запуск і оптимізація
   steps: [PATHS.send, PATHS.phone, PATHS.calculator, PATHS.trend],
-  // Кейс сукні, кейс декору, Shopify/Etsy, Google Ads/Shopify, image resizer
-  related: [PATHS.trend, PATHS.cart, PATHS.store, PATHS.mega, PATHS.image],
+  // Кейс сукні, кейс декору, Shopify/Etsy, Google Ads/Shopify, image resizer, реклама в ChatGPT
+  related: [PATHS.trend, PATHS.cart, PATHS.store, PATHS.mega, PATHS.image, PATHS.chat],
   sections: {
     // Пошук, домашня стрічка, товарні піни
     'what-is-pinterest-ads': [PATHS.search, PATHS.grid, PATHS.cart],
@@ -225,9 +225,45 @@ const pinterestAds: ServicePageGraphics = {
   ],
 };
 
+// Логотипа OpenAI в Simple Icons немає — біла іконка «чат + іскра», як у картці GPT Ads каталогу
+const chatSparkLogo =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M4 5h16v11H9l-5 4zM12 7.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z'/%3E%3C/svg%3E";
+
+const reklamaChatgpt: ServicePageGraphics = {
+  logo: chatSparkLogo,
+  // Магазини з каталогом, довгий вибір, бренди з Google/Meta, B2B, нові ринки, діючі акаунти
+  forWhom: [PATHS.cart, PATHS.search, PATHS.mega, PATHS.building, PATHS.globe, PATHS.gauge],
+  // Аудит і план, кабінет, Pixel і GA4, фід, оголошення, підказки контексту, перевірка, звіт
+  included: [
+    PATHS.target,
+    PATHS.briefcase,
+    PATHS.chart,
+    PATHS.grid,
+    PATHS.image,
+    PATHS.chat,
+    PATHS.checkCircle,
+    PATHS.clipboard,
+  ],
+  // Заявка, консультація, план, запуск і оптимізація
+  steps: [PATHS.send, PATHS.phone, PATHS.calculator, PATHS.trend],
+  // Кейс сукні, Google Ads, Pinterest Ads, Shopify, AI-пошук
+  related: [PATHS.trend, PATHS.mega, PATHS.image, PATHS.store, PATHS.sparkle],
+  sections: {
+    // Оголошення під відповіддю, каруселі й товари, показ за розмовою
+    'what-is-chatgpt-ads': [PATHS.chat, PATHS.grid, PATHS.search],
+    // Покази, кліки, конверсії, товари з фіду
+    'campaign-types': [PATHS.play, PATHS.trend, PATHS.target, PATHS.cart],
+  },
+  stack: [
+    ['Google Analytics', si('googleanalytics')],
+    ['Shopify', si('shopify')],
+  ],
+};
+
 export const SERVICE_PAGE_GRAPHICS: Record<string, ServicePageGraphics> = {
   shopify,
   'google-ads': googleAds,
   etsy,
   'pinterest-ads': pinterestAds,
+  'reklama-chatgpt': reklamaChatgpt,
 };

@@ -172,6 +172,7 @@ const pinterestAds: ServicePage = {
     ['Vývoj na Shopify', 'E-shop na Shopify', 'Kam viesť návštevnosť z Pinterestu: rýchly katalóg, pohodlná platba a doprava.', '/services/shopify'],
     ['Reklama', 'Google Ads', 'Vyhľadávanie a Shopping pre ľudí, ktorí už vedia, čo chcú kúpiť. Dobre dopĺňa Pinterest.', '/services/google-ads'],
     ['Nástroj', 'Rozmery obrázkov pre Pinterest', 'Pripravte piny v správnom pomere 2:3 priamo v prehliadači.', '/tools/image-resizer'],
+    ['Reklama', 'Reklama v ChatGPT', 'Ďalší kanál po Pintereste: vaše produkty pod odpoveďou ChatGPT, keď si človek vyberá.', '/services/reklama-chatgpt'],
   ],
   leadTitle: 'Prebereme Pinterest Ads pre váš e-shop',
   leadText: 'Napíšte nám o produkte a trhoch — pripravíme prognózu a plán spustenia.',
