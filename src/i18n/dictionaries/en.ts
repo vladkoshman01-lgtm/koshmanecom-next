@@ -66,6 +66,7 @@ const en: Dictionary = {
     submit: 'Send request',
     sending: 'Sending…',
     error: 'Please add your name and contact so we can get back to you.',
+    topicError: 'Please pick what you’re interested in. Not sure? Choose “Not sure where to start”.',
     sendError: 'We could not send your request. Please try again or message us on Telegram.',
     sentTitle: 'Request received',
     sentText: 'Thank you, {name}! A manager will contact you within one business day.',

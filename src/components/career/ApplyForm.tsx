@@ -42,6 +42,7 @@ export default function ApplyForm({ defaultRole }: { defaultRole?: string }) {
         topic: ['Вакансія', role].filter(Boolean).join(': '),
         comment: note,
         honeypot: readHoneypot(e.currentTarget),
+        form: 'Відгук на вакансію',
       });
       setSent(true);
     } catch {

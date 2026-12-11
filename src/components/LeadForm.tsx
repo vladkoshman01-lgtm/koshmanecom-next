@@ -44,6 +44,7 @@ export default function LeadForm({
   const [topic, setTopic] = useState<string | null>(null);
   const [note, setNote] = useState('');
   const [error, setError] = useState(false);
+  const [topicError, setTopicError] = useState(false);
   const [sendError, setSendError] = useState(false);
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
@@ -63,11 +64,24 @@ export default function LeadForm({
       return;
     }
     setError(false);
+    // Без вибраної теми заявка в Telegram незрозуміла — просимо обрати хоч «Не знаю»
+    if (!topic) {
+      setTopicError(true);
+      return;
+    }
+    setTopicError(false);
     setSendError(false);
     setSending(true);
 
     try {
-      await sendLead({ name, contact, topic: topic ?? undefined, comment: note, honeypot: readHoneypot(e.currentTarget) });
+      await sendLead({
+        name,
+        contact,
+        topic,
+        comment: note,
+        honeypot: readHoneypot(e.currentTarget),
+        form: 'Форма заявки на сторінці',
+      });
       setSent(true);
     } catch {
       // Заявка не дійшла — кажемо про це чесно, а не «дякуємо»
@@ -182,7 +196,10 @@ export default function LeadForm({
                   <button
                     key={label}
                     type="button"
-                    onClick={() => setTopic((cur) => (cur === label ? null : label))}
+                    onClick={() => {
+                      setTopic((cur) => (cur === label ? null : label));
+                      setTopicError(false);
+                    }}
                     className={`h-10 border-[1.5px] px-4 text-sm transition-colors ${
                       topic === label
                         ? 'border-brand-orange bg-brand-orange text-white'
@@ -210,6 +227,9 @@ export default function LeadForm({
 
             {error ? (
               <div className="text-sm font-semibold text-brand-orange">{t.lead.error}</div>
+            ) : null}
+            {topicError ? (
+              <div className="text-sm font-semibold text-brand-orange">{t.lead.topicError}</div>
             ) : null}
             {sendError ? (
               <div className="text-sm font-semibold text-brand-orange">{t.lead.sendError}</div>

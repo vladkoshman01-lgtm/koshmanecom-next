@@ -14,6 +14,7 @@ import {
   type CleanLead,
   type IpCounter,
 } from './leadGuard';
+import { formatLeadMessage } from './leadSource';
 
 export { cabinet, cabinetPinterestCallback, cabinetSync } from './cabinet';
 
@@ -188,11 +189,6 @@ function getFirstOfMonth() {
  * бо лічильник у пам'яті в кожного інстансу функції свій. Якщо Firestore
  * недоступний, заявку все одно пропускаємо: втратити ліда гірше, ніж спам. */
 
-/** Екранування під parse_mode=HTML, щоб імʼя з «<» не ламало повідомлення. */
-function escapeHtml(text: string) {
-  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-}
-
 function sha256(text: string) {
   return createHash('sha256').update(`koshman-leads:${text}`).digest('hex');
 }
@@ -309,15 +305,7 @@ export const contact = onRequest(
         return;
       }
 
-      const lines = [
-        '<b>Нова заявка з сайту</b>',
-        `Імʼя: ${escapeHtml(lead.name)}`,
-        `Контакт: ${escapeHtml(lead.contact)}`,
-      ];
-      if (lead.siteOrNiche) lines.push(`Задача: ${escapeHtml(lead.siteOrNiche)}`);
-      if (lead.page) lines.push(`Сторінка: ${escapeHtml(lead.page)}`);
-
-      if (!(await sendTelegram(lines.join('\n')))) {
+      if (!(await sendTelegram(formatLeadMessage(lead)))) {
         // Не ковтаємо помилку: краще показати людині «спробуйте ще раз»,
         // ніж втратити заявку з написом «дякуємо».
         await saveLead(lead, 'telegram_failed', now).catch(() => undefined);

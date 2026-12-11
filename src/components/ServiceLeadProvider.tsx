@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { fill, useT, useTr } from '@/i18n/LocaleProvider';
 import { readHoneypot, sendLead } from '@/lib/contact';
+import { takeLastClick, type Click } from '@/lib/leadSource';
 import HoneypotField from '@/components/HoneypotField';
 import { FormConsentNote } from '@/components/legal/LegalText';
 
@@ -13,7 +14,7 @@ import { FormConsentNote } from '@/components/legal/LegalText';
  * категорія і назва послуги — людині лишається залишити контакти.
  */
 
-type Target = { service: string; category: string };
+type Target = { service: string; category: string; trigger: Click | null };
 
 type ServiceLeadContextValue = {
   openLead: (service: string, category: string) => void;
@@ -74,6 +75,8 @@ function LeadDialog({ target, onClose }: { target: Target; onClose: () => void }
         topic: `${target.category} — ${target.service}`,
         comment: note,
         honeypot: readHoneypot(e.currentTarget),
+        form: 'Вікно заявки на послугу',
+        trigger: target.trigger,
       });
       setSent(true);
     } catch {
@@ -204,7 +207,8 @@ export default function ServiceLeadProvider({ children }: { children: React.Reac
   const closeLead = useCallback(() => setTarget(null), []);
   const value = useMemo(
     () => ({
-      openLead: (service: string, category: string) => setTarget({ service, category }),
+      // Кнопку беремо в момент відкриття: потім людина клікає вже всередині вікна
+      openLead: (service: string, category: string) => setTarget({ service, category, trigger: takeLastClick() }),
       closeLead,
     }),
     [closeLead],
