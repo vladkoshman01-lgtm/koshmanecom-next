@@ -443,10 +443,10 @@ const en: Record<string, string> = {
     'Running Etsy/Shopify projects, client communication and deadline control.',
   'Налаштування та оптимізація реклами Meta, Google, Pinterest Ads.':
     'Setting up and optimising Meta, Google and Pinterest Ads.',
-  'AI‑контент, візуали, описи та автоматизація контент‑процесів.':
-    'AI content, visuals, descriptions and content process automation.',
   'Ведення Etsy‑магазинів: оптимізація лістингів, SEO, аналітика та масштабування.':
     'Running Etsy shops: listing optimisation, SEO, analytics and scaling.',
+  'Ведення Amazon‑акаунтів: лістинги, Amazon Ads, аналітика та ріст продажів.':
+    'Running Amazon accounts: listings, Amazon Ads, analytics and sales growth.',
   'Робота з вхідними заявками, комунікація з клієнтами та закриття угод.':
     'Working with inbound requests, client communication and closing deals.',
   'Розробка та підтримка Shopify-магазинів, інтеграції та кастомні рішення.':

@@ -444,10 +444,10 @@ const sk: Record<string, string> = {
     'Vedenie projektov Etsy/Shopify, komunikácia s klientmi a strážanie termínov.',
   'Налаштування та оптимізація реклами Meta, Google, Pinterest Ads.':
     'Nastavenie a optimalizácia reklamy Meta, Google a Pinterest Ads.',
-  'AI‑контент, візуали, описи та автоматизація контент‑процесів.':
-    'AI obsah, vizuály, popisy a automatizácia obsahových procesov.',
   'Ведення Etsy‑магазинів: оптимізація лістингів, SEO, аналітика та масштабування.':
     'Vedenie obchodov na Etsy: optimalizácia listingov, SEO, analytika a škálovanie.',
+  'Ведення Amazon‑акаунтів: лістинги, Amazon Ads, аналітика та ріст продажів.':
+    'Správa účtov na Amazone: listingy, Amazon Ads, analytika a rast predaja.',
   'Робота з вхідними заявками, комунікація з клієнтами та закриття угод.':
     'Práca s prichádzajúcimi dopytmi, komunikácia s klientmi a uzatváranie obchodov.',
   'Розробка та підтримка Shopify-магазинів, інтеграції та кастомні рішення.':
