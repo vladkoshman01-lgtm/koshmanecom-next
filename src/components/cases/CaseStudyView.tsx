@@ -99,8 +99,9 @@ function FeedPin({
 const NUMBER_LOCALE: Record<Locale, string> = { uk: 'uk-UA', en: 'en-GB', sk: 'sk-SK' };
 
 /** Значення на графіку: ціле з розділювачем тисяч або «4,1x» — у форматі мови сторінки. */
-function formatValue(value: number, format: 'int' | 'x', locale: Locale) {
+function formatValue(value: number, format: 'int' | 'x' | 'pct', locale: Locale) {
   const tag = NUMBER_LOCALE[locale];
+  if (format === 'pct') return `${value.toLocaleString(tag, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
   return format === 'x'
     ? `${value.toLocaleString(tag, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}x`
     : value.toLocaleString(tag);
@@ -567,6 +568,32 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
         </div>
       </section>
 
+      {/* Мокапи сайту клієнта — світла секція одразу після рішення */}
+      {study.showcase ? (
+        <section className="bg-[#F4F4F4]">
+          <div className="shell py-16 md:py-28">
+            <h2 className="fs-44 mob-26 m-0 max-w-[44rem] font-bold text-[#222222]">{study.showcase.title}</h2>
+            {study.showcase.text ? (
+              <p className="m-0 mt-5 max-w-[46rem] text-[0.9375rem] leading-[1.7] text-[#555555] md:text-[1.0625rem]">{study.showcase.text}</p>
+            ) : null}
+            <div className="mt-10 grid gap-x-8 gap-y-10 md:mt-14 md:grid-cols-2 md:gap-y-14">
+              {study.showcase.items.map((item) => (
+                <figure key={item.src} className="m-0">
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    loading="lazy"
+                    className="block h-auto w-full"
+                    style={{ aspectRatio: item.ratio ?? '1600/952' }}
+                  />
+                  <figcaption className="mt-3 text-[0.9375rem] leading-[1.6] text-[#444444] md:text-base">{item.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* Типи кампаній — окрема світла секція, щоб темний блок не був суцільним */}
       {study.campaigns ? (
         <section className="bg-[#F4F4F4]">
@@ -595,8 +622,8 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
 
       {/* Результати */}
       <section id="results" className="scroll-mt-16 bg-[#EEEEEE] md:scroll-mt-[5.125rem]">
-        <div className="shell grid gap-12 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-20 md:py-28">
-          <div>
+        <div className="shell grid grid-cols-1 gap-12 py-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-20 md:py-28">
+          <div className="min-w-0">
             <h2 className="fs-44 mob-26 m-0 font-bold text-[#222222]">{study.results.title}</h2>
             <ul className="m-0 mt-7 flex list-none flex-col p-0 md:mt-10">
               {study.results.items.map(([head, tail]) => (
@@ -642,7 +669,7 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
                 className="block h-auto w-full"
               />
             ) : (
-            <div role="img" aria-label={chart.alt}>
+            <div role="img" aria-label={chart.alt} className="min-w-0">
               <div className="flex items-start justify-between gap-4">
                 <span className="text-[0.8125rem] font-bold uppercase tracking-[0.12em] text-[#8A8A8A]">{chart.label}</span>
                 <span
@@ -658,10 +685,10 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
                   const last = i === all.length - 1;
                   const showValue = chart.labels === 'all' || first || last;
                   return (
-                    <div key={month} className="flex h-full flex-1 flex-col justify-end">
+                    <div key={month} className="flex h-full min-w-0 flex-1 flex-col justify-end">
                       {showValue ? (
                         <span
-                          className={`mb-2 whitespace-nowrap text-[1.0625rem] font-bold leading-none transition-opacity duration-500 md:text-[1.5rem] ${
+                          className={`mb-2 whitespace-nowrap ${last && !first ? 'self-end' : ''} text-[1.0625rem] font-bold leading-none transition-opacity duration-500 md:text-[1.5rem] ${
                             last ? 'text-brand-orange' : 'text-[#8A8A8A]'
                           }`}
                           style={{
@@ -687,7 +714,7 @@ export default function CaseStudyView({ study, leadForm }: { study: CaseStudy; l
               </div>
               <div className="mt-3 flex gap-2.5 md:gap-4">
                 {chart.months.map(([month, , short]) => (
-                  <span key={month} className="flex-1 text-center text-[0.75rem] leading-[1.3] text-[#555555] md:text-[0.875rem]">
+                  <span key={month} className="min-w-0 flex-1 text-center text-[0.75rem] leading-[1.3] text-[#555555] md:text-[0.875rem]">
                     <span className="md:hidden">{short}</span>
                     <span className="hidden md:inline">{month}</span>
                   </span>

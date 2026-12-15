@@ -11,6 +11,7 @@ import { ukCaseStudies } from './uk';
 const wed = ukCaseStudies['pinterest-ads-wedding-dresses'];
 const decor = ukCaseStudies['pinterest-ads-home-decor'];
 const etsy = ukCaseStudies['etsy-jewelry-shop-seo'];
+const bbp = ukCaseStudies['shopify-b2b-beauty-supplies'];
 
 /** Rovnaké piny v rovnakom poradí, s alt textom po slovensky. */
 function withAlts(pins: CaseStudy['solution']['pins'], alts: string[]) {
@@ -457,5 +458,137 @@ export const skCaseStudies: Record<string, CaseStudy> = {
     ],
     leadTitle: 'Chcete takto rozbehnúť aj svoj Etsy obchod?',
     leadText: 'Pozrieme sa na váš obchod, listingy a niku a ukážeme, čo bráni Etsy zobrazovať vaše produkty.',
+  },
+
+  // Slovenská verzia: domovský trh klientky. Kľúčové slová: B2B e-shop (50/mes.), B2B portál (90), Shopify Slovensko (90), shopify b2b (10).
+  'shopify-b2b-beauty-supplies': {
+    ...bbp,
+    metaTitle: 'B2B e-shop na Shopify bez Plus: prípadová štúdia | Koshman Ecom',
+    metaDescription:
+      'B2B e-shop na Shopify bez tarifu Plus: B2B portál pre nechtové dizajnérky so zľavami podľa úrovní a +58 % tržieb mesačne.',
+    keywords:
+      'B2B e-shop, B2B eshop Shopify, B2B portál pre e-shop, Shopify Slovensko, veľkoobchod na Shopify, Shopify B2B bez Plus, tvorba e-shopu na Shopify',
+    breadcrumb: 'B2B e-shop na Shopify pre materiály na nechty',
+    h1: 'Prípadová štúdia Shopify B2B: +58 % tržieb po spustení veľkoobchodu pre profesionálky',
+    lead: 'Nový web, B2B portál so zľavami až 25 % a +58 % tržieb mesačne pre slovenský e-shop s materiálmi na nechty.',
+    tags: ['Shopify', 'B2B', 'Beauty', 'Slovensko'],
+    summary:
+      'Za štyri mesiace sme e-shop poskladali nanovo: nový dizajn, prehľadný katalóg a B2B portál, kde sa profesionálky samy zaregistrujú a nakupujú za svoje ceny. Po spustení vzrástli mesačné tržby o 58 % a salóny a nechtové dizajnérky dnes tvoria štvrtinu obratu. Bez prechodu na Shopify Plus, ktorý by stál viac ako 20 000 $ ročne.',
+    facts: [
+      ['Klient', 'E-shop s profesionálnymi materiálmi na nechty'],
+      ['Trh', 'Slovensko'],
+      ['Čo sme robili', 'dizajn, katalóg, B2B portál, landing page pre profesionálky, integrácie'],
+      ['Obdobie', 'marec – júl 2026, potom mesačná správa e-shopu'],
+    ],
+    cover: { ...bbp.cover, alt: 'Web e-shopu s materiálmi na nechty na Shopify po prerobení: úvodná stránka, B2B landing page a zľavy pre profesionálky v mobile' },
+    og: {
+      title: 'B2B e-shop na Shopify bez Plus',
+      subtitle: 'Materiály na nechty · Slovensko · +58 % tržieb mesačne · štvrtina obratu z B2B',
+    },
+    metrics: [
+      ['+58 %', 'tržieb mesačne po spustení'],
+      ['25 %', 'obratu tvoria salóny a profesionálky'],
+      ['2,4 %', 'konverzný pomer v novembri'],
+      ['20 000 $+', 'ročne ušetrených na tarife'],
+    ],
+    task: {
+      title: 'Čo klientka potrebovala',
+      paragraphs: [
+        'Medzi zákazníkmi e-shopu je veľa profesionálok: nechtových dizajnérok a salónov, ktoré nakupujú gél laky, bázy a nástroje pravidelne a vo väčšom. Potrebujú vlastné ceny, rýchlu objednávku a pocit, že e-shop je robený pre ne.',
+        'Plnohodnotné B2B v Shopify vtedy ponúkal len tarif Shopify Plus, od 2 300 $ mesačne. Klientka chcela riešenie, ktoré dá profesionálkam všetko potrebné bez takého poplatku. A popri tom obnoviť vzhľad webu a upratať katalóg.',
+      ],
+    },
+    solution: {
+      ...bbp.solution,
+      title: 'Čo sme urobili',
+      steps: {
+        ...bbp.solution.steps,
+        title: 'Ako prebiehal projekt',
+        badge: 'mesačná správa e-shopu',
+        items: [
+          ['B2B systém', 'Portál pre profesionálky na SparkLayer: registrácia, overenie statusu cez tag b2b_verified a samostatná šablóna produktu s veľkoobchodnými cenami.', 'key'],
+          ['B2B landing page a bloky', 'Stránka pre profesionálky s registračným formulárom a v maloobchodnom e-shope bloky, ktoré ich vedú k veľkoobchodným podmienkam.', 'edit'],
+          ['UX a katalóg', 'Filtre katalógu, nová stránka produktu, obnovená úvodná stránka aj mobilná verzia: nakupuje sa ľahko z akéhokoľvek zariadenia.', 'brush'],
+          ['Technická optimalizácia', 'Opravili sme chyby, ktoré sa na webe nahromadili: e-shop je rýchlejší a stabilnejší. Ďalej ho mesačne spravujeme.', 'settings'],
+        ],
+      },
+      cards: [
+        ['Obchádzka namiesto Shopify Plus', 'B2B sme postavili na aplikácii SparkLayer a e-shop zostal na bežnom tarife. Rozdiel oproti Plus presahuje 20 000 $ ročne a tie peniaze pracujú pre firmu, nie na poplatok.'],
+        ['Zľavy, ktoré rastú s profesionálkou', 'Čím viac nakúpi, tým vyššia úroveň: 15 %, 20 % alebo 25 % podľa sumy objednávok. Dôvod vracať sa práve sem, nie k susednému e-shopu.'],
+      ],
+    },
+    showcase: {
+      title: 'Ako e-shop vyzerá dnes',
+      text: 'Jeden web pre dve skupiny zákazníkov: bežná zákazníčka vidí bežný e-shop, profesionálka po prihlásení vidí svoje ceny.',
+      items: [
+        { src: '/cases/beauty-b2b-hero.webp', alt: 'B2B landing page e-shopu s materiálmi na nechty na Shopify, prvá obrazovka', caption: 'B2B landing page: prvá obrazovka pre salóny a profesionálky.' },
+        { src: '/cases/beauty-b2b-tiers.webp', alt: 'Úrovne zliav pre profesionálky 15 %, 20 % a 25 % na webe na Shopify', caption: 'Úrovne zliav: čím vyššia suma objednávok, tým vyššia zľava.' },
+        { src: '/cases/beauty-b2b-steps.webp', alt: 'Päť krokov k B2B spolupráci na webe e-shopu na Shopify', caption: 'Päť jednoduchých krokov od registrácie po prvú veľkoobchodnú objednávku.' },
+        { src: '/cases/beauty-catalog.webp', alt: 'Katalóg gél lakov s filtrami podľa dostupnosti, ceny a značky na Shopify', caption: 'Nový katalóg s filtrami podľa značky, ceny a dostupnosti.' },
+      ],
+    },
+    results: {
+      ...bbp.results,
+      title: 'Čo sme sľúbili a čo klientka dostala',
+      items: [
+        ['Jasná cesta pre profesionálky.', 'Landing page, formulár a päť krokov od registrácie po prvú veľkoobchodnú objednávku.'],
+        ['Viac veľkoobchodných objednávok.', 'Podiel B2B na tržbách vzrástol z 9 % na 25 % a veľkoobchodná objednávka je 2,4-krát vyššia ako maloobchodná.'],
+        ['Lepší konverzný pomer.', 'Z 1,6 % na 1,9 % v priemere, v novembri 2,4 %.'],
+        ['Vyššie tržby.', '+58 % mesačne v auguste – novembri oproti januáru – februáru, +41 % objednávok.'],
+        ['Jednoduchšia práca manažérov.', 'Manažér len potvrdí status profesionálky, ceny a zľavy systém ráta sám.'],
+        ['Rýchlejší a stabilnejší e-shop.', 'Opravili sme chyby, ktoré sa na webe nahromadili pred nami.'],
+      ],
+      chart: {
+        label: 'Konverzný pomer webu po mesiacoch, 2026',
+        alt: 'Konverzný pomer e-shopu s materiálmi na nechty na Shopify vzrástol na 2,4 % v novembri 2026 po spustení nového webu a B2B',
+        growth: '2,4 %',
+        months: [
+          ['Jan', 1.7, 'Jan'],
+          ['Feb', 1.5, 'Feb'],
+          ['Mar', 1.4, 'Mar'],
+          ['Apr', 0.7, 'Apr'],
+          ['Máj', 1.6, 'Máj'],
+          ['Jún', 0.8, 'Jún'],
+          ['Júl', 1.8, 'Júl'],
+          ['Aug', 1.6, 'Aug'],
+          ['Sep', 1.8, 'Sep'],
+          ['Okt', 1.9, 'Okt'],
+          ['Nov', 2.4, 'Nov'],
+        ],
+        labels: 'ends',
+        format: 'pct',
+        table: ['Mesiac', 'Konverzný pomer'],
+      },
+    },
+    insights: {
+      title: 'Čo sme zistili',
+      intro: 'Tri poznatky, s ktorými dnes ideme do každého B2B na Shopify.',
+      items: [
+        ['Drahý tarif netreba vždy', 'Najprv prepočítame, čo firma naozaj potrebuje. Veľkoobchodné ceny, portál a rýchla objednávka často výborne fungujú na bežnom tarife so správnou aplikáciou.', 'key'],
+        ['Veľkoobchod predáva, keď je vidieť', 'Profesionálka musí hneď vidieť podmienky a tlačidlo registrácie. Preto sme landing page robili spolu s portálom, nie až potom.', 'store'],
+        ['Úrovne zliav fungujú ako vernostný program', 'Profesionálky objednávajú viac, aby sa dostali na vyššiu úroveň. Veľkoobchodná objednávka je tu 2,4-krát vyššia ako maloobchodná.', 'scale'],
+      ],
+    },
+    conclusion: {
+      title: 'Záver',
+      text: 'B2B na Shopify nemusí znamenať drahý tarif. Riešenie sme poskladali podľa potrieb klientky a e-shop získal nový stabilný predajný kanál, pričom peniaze, ktoré by išli na Plus, zostali vo firme.',
+      ctaLabel: 'Prebrať Shopify projekt',
+    },
+    serviceLink: {
+      text: 'Plánujete maloobchod aj veľkoobchod na jednom webe?',
+      label: 'Tvorba a správa e-shopov na Shopify',
+      href: '/services/shopify',
+    },
+    faqTitle: 'Časté otázky o B2B na Shopify',
+    faq: [
+      ['Dá sa spraviť B2B e-shop na Shopify bez tarifu Plus?', 'Áno. Základné B2B je dnes v tarifoch Basic, Grow aj Advanced a na flexibilnejšie scenáre, napríklad zľavy podľa úrovní pre rôzne skupiny zákazníkov, sa hodia B2B aplikácie. V tejto štúdii sme spustili B2B portál na bežnom tarife.'],
+      ['Čo získa B2B zákazník na takom webe?', 'Po registrácii a overení vidí nechtová dizajnérka svoje ceny a úroveň zľavy a objednáva v tom istom e-shope ako maloobchodné zákazníčky.'],
+      ['Ako dlho trvá prerábka e-shopu a spustenie B2B?', 'V tomto projekte práce trvali od marca do júla 2026. Termín závisí od veľkosti katalógu, dizajnu a počtu integrácií.'],
+      ['Ovplyvní prerábka e-shopu tržby?', 'Počas veľkých zmien môžu tržby dočasne klesnúť, preto práce plánujeme spolu s klientom. Tu sa po spustení tržby dostali na úroveň 1,4- až 1,9-krát vyššiu ako pred začiatkom.'],
+      ['Kedy sa oplatí prejsť na Shopify Plus?', 'Keď firma potrebuje ceny a katalógy pre konkrétne spoločnosti, zložité platby alebo veľké objemy. Vtedy sa Plus vráti. Dovtedy prepočítame, či nestačí bežný tarif s aplikáciami.'],
+      ['Čo sa deje po spustení?', 'E-shop ďalej mesačne spravujeme: úpravy a ďalší rozvoj webu. Po odovzdaní nezamrzne.'],
+    ],
+    leadTitle: 'Chcete maloobchod aj veľkoobchod na jednom Shopify webe?',
+    leadText: 'Napíšte nám o e-shope a svojich B2B zákazníkoch a ukážeme vám, ako to spraviť bez zbytočných výdavkov na tarif.',
   },
 };
