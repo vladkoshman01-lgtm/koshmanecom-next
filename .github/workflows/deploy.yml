@@ -1,0 +1,46 @@
+name: Deploy to Firebase (production)
+
+# Кожне злиття в main збирає сайт і викладає його на koshmanecom.com.
+# Потрібні два секрети репозиторію (Settings → Secrets and variables → Actions):
+#   FIREBASE_SERVICE_ACCOUNT — JSON-ключ сервісного акаунта Firebase
+#   ENV_FILE                 — вміст локального .env.local (NEXT_PUBLIC_* змінні)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          npm ci --prefix functions
+
+      - name: Write env file
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: printf '%s\n' "$ENV_FILE" > .env.production.local
+
+      - name: Build
+        run: npm run build
+
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: koshman-ecom-landing-729-54b1a
+          target: production
+          channelId: live
